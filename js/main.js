@@ -168,3 +168,44 @@
   }
 
 })();
+
+/* 8) 견적 문의 안내 창 (2026-12-01 추가 — 기존 블록 무수정)
+ * [data-quote-open] 링크는 href 가 견적 메일(mailto)이라 자바스크립트가 꺼져도 메일 작성 창이 열린다.
+ * 자바스크립트가 켜져 있으면 기본 동작을 막고 #quoteModal 안내 창을 연다.
+ * 닫기: 오른쪽 위 ✕ · 바깥 클릭 · Esc */
+(function () {
+  "use strict";
+  var quoteModal = document.getElementById("quoteModal");
+  if (!quoteModal) return;
+  var openers = document.querySelectorAll("[data-quote-open]");
+  var lastFocus = null;
+  function isOpen() {
+    return quoteModal.classList.contains("is-open");
+  }
+  function openQuote(e) {
+    if (e && (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)) return;
+    if (e) e.preventDefault();
+    lastFocus = document.activeElement;
+    quoteModal.classList.add("is-open");
+    var first = quoteModal.querySelector("[data-quote-primary]");
+    if (first) first.focus();
+  }
+  function closeQuote() {
+    if (!isOpen()) return;
+    quoteModal.classList.remove("is-open");
+    if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+  }
+  for (var q = 0; q < openers.length; q++) {
+    openers[q].addEventListener("click", openQuote);
+  }
+  quoteModal.addEventListener("click", function (e) {
+    if (e.target === quoteModal) closeQuote();
+  });
+  var quoteClosers = quoteModal.querySelectorAll("[data-quote-close]");
+  for (var qc = 0; qc < quoteClosers.length; qc++) {
+    quoteClosers[qc].addEventListener("click", closeQuote);
+  }
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeQuote();
+  });
+})();
