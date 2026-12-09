@@ -2,4 +2,12 @@ User-agent: *
 Allow: /
 Disallow: /hp-stats/
 
+User-agent: Yeti
+Allow: /
+Disallow: /hp-stats/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /hp-stats/
+
 Sitemap: https://supportsmt.com/sitemap.xml
