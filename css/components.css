@@ -2753,3 +2753,8 @@ html:lang(zh-Hans) .case-cta .case__actions {
   flex-shrink: 1;
   min-width: 0;
 }
+
+/* 일본어판 첫 화면 제목: 「スポーツライフ」가 단어 중간에서 끊기지 않게 (2026-12-10) */
+html:lang(ja) .hero h1 .grad-text {
+  white-space: nowrap;
+}
