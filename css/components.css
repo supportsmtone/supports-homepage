@@ -2528,3 +2528,228 @@ a.op-card:hover,
 .nav .nav__cta {
   white-space: nowrap;
 }
+
+/* ═══ 다국어 (2026-12-10 추가 — 기존 규칙 무수정, 이 아래는 추가만) ═══ */
+/* 머리말 언어 드롭다운 — <details> 라 JS 없이 열고 닫힌다 */
+.lang-menu {
+  position: relative;
+  flex: none;
+}
+
+.lang-menu > summary {
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 10px;
+  border-radius: var(--r-pill);
+  color: var(--text-2);
+  font-weight: 500;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.lang-menu > summary::-webkit-details-marker {
+  display: none;
+}
+
+.lang-menu > summary::marker {
+  content: "";
+}
+
+.lang-menu > summary:hover,
+.lang-menu[open] > summary {
+  color: var(--text);
+  background: rgba(124, 58, 237, 0.07);
+}
+
+.lang-menu > summary svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+
+.lang-menu__list {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 110;
+  min-width: 140px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: #fff;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-md);
+  box-shadow: 0 10px 30px rgba(23, 24, 29, 0.12);
+}
+
+.lang-menu__list a {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: var(--text-2);
+  font-size: 0.92rem;
+  white-space: nowrap;
+}
+
+.lang-menu__list a:hover {
+  color: var(--text);
+  background: rgba(124, 58, 237, 0.07);
+}
+
+.lang-menu__list a[aria-current="true"] {
+  color: var(--violet-deep);
+  background: var(--violet-bg);
+  font-weight: 700;
+}
+
+/* 모바일 메뉴·푸터 아래 줄의 언어 목록 */
+.lang-switch {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  color: var(--text-3);
+  font-size: var(--fs-cap);
+}
+
+.lang-switch a {
+  color: var(--text-2);
+  white-space: nowrap;
+}
+
+.lang-switch a:hover {
+  color: var(--violet);
+}
+
+.lang-switch a[aria-current="true"] {
+  color: var(--violet-deep);
+  font-weight: 700;
+}
+
+.lang-switch--mobile {
+  margin-top: 22px;
+  gap: 8px 14px;
+  font-size: 1rem;
+}
+
+.lang-switch--footer {
+  flex-basis: 100%;
+}
+
+/* 번역판에만 들어가는 사실 안내 한 줄 */
+.i18n-notice {
+  flex-basis: 100%;
+  margin: 0 0 4px;
+  padding: 10px 14px;
+  border-radius: var(--r-md);
+  background: var(--violet-bg);
+  color: var(--violet-deep);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.page-hero .i18n-notice {
+  margin-top: 18px;
+}
+
+/* 번역판에서 한국어로만 제공되는 페이지로 가는 링크 뒤 표시 */
+.ko-only {
+  margin-left: 0.3em;
+  font-size: 0.85em;
+  font-weight: inherit;
+  opacity: 0.75;
+}
+
+/* 언어별 글꼴·줄바꿈 — <html lang> 이 해당 언어일 때만 적용(한국어 페이지 무영향) */
+html:lang(ja) body {
+  font-family: "Hiragino Sans", "Yu Gothic", "Meiryo", "Noto Sans JP", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html:lang(zh-Hans) body {
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html:lang(ja) *,
+html:lang(zh-Hans) * {
+  word-break: normal !important;
+  line-break: strict;
+  overflow-wrap: anywhere;
+}
+
+html:lang(en) *:not(.modal__email):not(.quote-card__addr) {
+  word-break: normal !important;
+  overflow-wrap: break-word;
+}
+
+/* ═══ 다국어 4단계 — 번역판 화면 넘침 보정 (2026-12-10 추가, html:lang(en|ja|zh-Hans) 한정 · 한국어 페이지 무영향) ═══ */
+/* 머리말: 영어·일본어 메뉴 글자가 길어 9개 항목이 한 줄에 들어가도록 간격·글자 크기를 조금 줄인다 */
+html:lang(en) .header .nav,
+html:lang(ja) .header .nav {
+  gap: 2px;
+}
+
+html:lang(en) .header .nav__link,
+html:lang(ja) .header .nav__link {
+  padding: 8px 9px;
+  font-size: 0.9rem;
+}
+
+html:lang(en) .header .nav__cta,
+html:lang(ja) .header .nav__cta {
+  margin-left: 6px;
+  padding: 11px 18px;
+  font-size: 0.92rem;
+}
+
+html:lang(en) .header .lang-menu > summary,
+html:lang(ja) .header .lang-menu > summary {
+  padding: 8px;
+}
+
+/* 번역판은 메뉴가 한국어보다 길어 1119px 이하에서 모바일 메뉴(햄버거)로 바꾼다(한국어는 900px 그대로) */
+@media (max-width: 1119px) {
+  html:lang(en) .header .nav,
+  html:lang(ja) .header .nav,
+  html:lang(zh-Hans) .header .nav {
+    display: none;
+  }
+
+  html:lang(en) .header .menu-toggle,
+  html:lang(ja) .header .menu-toggle,
+  html:lang(zh-Hans) .header .menu-toggle {
+    display: flex;
+  }
+}
+
+/* 대회 실적 숫자 상자: 한국어판의 「줄바꿈 안 함」 묶음이 번역문에서는 상자보다 길어 넘친다
+   → 묶음은 그대로 다음 줄로 넘기되(inline-block), 상자보다 길면 그 안에서만 줄바꿈 */
+html:lang(en) .event-stat span > span[style*="nowrap"],
+html:lang(ja) .event-stat span > span[style*="nowrap"],
+html:lang(zh-Hans) .event-stat span > span[style*="nowrap"] {
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal !important;
+}
+
+/* 일본어·중국어 「（韓国語）」: 전각 괄호 자체에 왼쪽 여백이 있어 추가 여백을 없앤다 */
+html:lang(ja) .ko-only,
+html:lang(zh-Hans) .ko-only {
+  margin-left: 0;
+}
+
+/* 대회 운영 문의 박스: 번역문 단추 두 개가 한 줄 폭보다 길면 단추 묶음이 줄어들어 각자 한 줄씩 차지하게
+   (한국어판은 단추 묶음이 줄어들지 않게 되어 있어 영어·일본어 375 폭에서 가로로 넘쳤다) */
+html:lang(en) .case-cta .case__actions,
+html:lang(ja) .case-cta .case__actions,
+html:lang(zh-Hans) .case-cta .case__actions {
+  flex-shrink: 1;
+  min-width: 0;
+}

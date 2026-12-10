@@ -139,7 +139,7 @@
     function card(v) {
       var dur = v.duration ? '<span class="video-card__dur">' + esc(v.duration) + "</span>" : "";
       var meta = [];
-      if (v.viewCount > 0) meta.push("조회수 " + esc(v.viewCompact));
+      if (v.viewCount > 0) meta.push(T("72b0179650", "조회수 ") + esc(v.viewCompact));
       if (v.publishedAt) meta.push(esc(v.publishedAt));
       return (
         '<a class="video-card" href="' + esc(v.url) + '" target="_blank" rel="noopener">' +
@@ -162,9 +162,28 @@
       })
       .catch(function () {
         videoRoot.innerHTML =
-          '<div class="video-empty">영상을 불러오지 못했습니다. ' +
-          '<a href="https://www.youtube.com/channel/UCSKQ8RcZ2vwnTKWcPR5_VtA" target="_blank" rel="noopener" style="color:var(--violet);font-weight:700;">유튜브 채널에서 보기 →</a></div>';
+          T("527854df31", '<div class="video-empty">영상을 불러오지 못했습니다. ') +
+          T("d805d6d637", '<a href="https://www.youtube.com/channel/UCSKQ8RcZ2vwnTKWcPR5_VtA" target="_blank" rel="noopener" style="color:var(--violet);font-weight:700;">유튜브 채널에서 보기 →</a></div>');
       });
+  }
+
+  // 9) 번역판 문구 (2026-12-10 추가 — 위 7) 의 문구 3개만 이 함수를 거친다)
+  //    <html lang> 이 ko 이거나 사전이 없으면 원문(ko)을 그대로 돌려준다 → 한국어 페이지 출력은 이전과 같다.
+  //    번역판(/en/ /ja/ /zh/)은 build.py 가 넣은 <script type="application/json" id="sp-i18n"> 에서
+  //    번역 사전 id(catalog/ko.json 의 js 항목 id)로 찾는다.
+  function T(id, ko) {
+    try {
+      var lang = String(document.documentElement.getAttribute("lang") || "").toLowerCase();
+      if (!lang || lang.indexOf("ko") === 0) return ko;
+      if (!T.tab) {
+        var el = document.getElementById("sp-i18n");
+        T.tab = (el && JSON.parse(el.textContent || el.innerHTML || "{}")) || {};
+      }
+      var v = T.tab[id];
+      return typeof v === "string" && v ? v : ko;
+    } catch (e) {
+      return ko;
+    }
   }
 
 })();

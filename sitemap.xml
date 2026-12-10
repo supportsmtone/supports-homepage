@@ -1,17 +1,260 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://supportsmt.com/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
-  <url><loc>https://supportsmt.com/tournaments.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>https://supportsmt.com/groups.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>https://supportsmt.com/bbom.html</loc><lastmod>2026-12-10</lastmod><priority>0.6</priority></url>
-  <url><loc>https://supportsmt.com/courts.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>https://supportsmt.com/start.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://supportsmt.com/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/"/>
+  </url>
+  <url><loc>https://supportsmt.com/tournaments.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/tournaments.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/groups.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/groups.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/bbom.html</loc><lastmod>2026-12-10</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/bbom.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/courts.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/courts.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/start.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/start.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/start.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/start.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/start.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/start.html"/>
+  </url>
   <url><loc>https://supportsmt.com/privacy.html</loc><lastmod>2026-12-10</lastmod><priority>0.1</priority></url>
   <url><loc>https://supportsmt.com/terms.html</loc><lastmod>2026-12-10</lastmod><priority>0.2</priority></url>
-  <url><loc>https://supportsmt.com/operators.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>https://supportsmt.com/features/announce.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>https://supportsmt.com/features/bracket.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://supportsmt.com/operators.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/operators.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/features/announce.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/features/announce.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/features/bracket.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/features/bracket.html"/>
+  </url>
   <url><loc>https://supportsmt.com/blog/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
   <url><loc>https://supportsmt.com/blog/what-is-supports.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
   <url><loc>https://supportsmt.com/blog/dobong-women-youth-guide.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://supportsmt.com/en/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/"/>
+  </url>
+  <url><loc>https://supportsmt.com/en/tournaments.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/tournaments.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/en/groups.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/groups.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/en/bbom.html</loc><lastmod>2026-12-10</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/bbom.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/en/courts.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/courts.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/en/start.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/start.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/start.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/start.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/start.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/start.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/en/operators.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/operators.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/en/features/announce.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/features/announce.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/en/features/bracket.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/features/bracket.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/ja/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/"/>
+  </url>
+  <url><loc>https://supportsmt.com/ja/tournaments.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/tournaments.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/ja/groups.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/groups.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/ja/bbom.html</loc><lastmod>2026-12-10</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/bbom.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/ja/courts.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/courts.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/ja/start.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/start.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/start.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/start.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/start.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/start.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/ja/operators.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/operators.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/ja/features/announce.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/features/announce.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/ja/features/bracket.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/features/bracket.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/zh/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/"/>
+  </url>
+  <url><loc>https://supportsmt.com/zh/tournaments.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/tournaments.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/tournaments.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/zh/groups.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/groups.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/groups.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/zh/bbom.html</loc><lastmod>2026-12-10</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/bbom.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/bbom.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/zh/courts.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/courts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/courts.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/zh/start.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/start.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/start.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/start.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/start.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/start.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/zh/operators.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/operators.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/operators.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/zh/features/announce.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/features/announce.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/features/announce.html"/>
+  </url>
+  <url><loc>https://supportsmt.com/zh/features/bracket.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/features/bracket.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/features/bracket.html"/>
+  </url>
 </urlset>

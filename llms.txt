@@ -48,3 +48,7 @@
 ## 소식(블로그)
 - [써포츠는 어떤 앱인가요? 생활체육 대회 접수부터 결과까지](https://supportsmt.com/blog/what-is-supports.html): 써포츠 한 문장 소개와 대회·모임·구장 기능, 도봉구청장기 운영 숫자 (2026-12-01)
 - [제2회 도봉구 여성·청년회 배드민턴대회 요강·일정 정리 — 12월 9일 접수 마감](https://supportsmt.com/blog/dobong-women-youth-guide.html): 2026.12.19~20 다락원, 팀당 60,000원, 접수 12월 9일 24시 (2026-12-01, 12-10 고침)
+
+- 영어판(English): https://supportsmt.com/en/
+- 일본어판(日本語): https://supportsmt.com/ja/
+- 중국어 간체판(中文): https://supportsmt.com/zh/
