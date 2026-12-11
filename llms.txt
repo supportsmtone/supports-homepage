@@ -41,6 +41,7 @@
 
 ## 대회 운영·기능 페이지
 - [대회 운영](https://supportsmt.com/operators.html): 접수·리그 구성·대진표·코트 태블릿 점수·AI 장내 방송·실시간 결과로 이어지는 대회 운영 안내
+- 연합회 대회 지원 이벤트: 써포츠를 처음 사용하는 연합회 대회는 최초 1회 무상으로 지원합니다.
 - [AI 장내 방송](https://supportsmt.com/features/announce.html): 경기 호출·선수 미출전·콕 요청을 AI 음성으로 방송
 - [참가자 관리·대진표](https://supportsmt.com/features/bracket.html): 접수된 팀으로 리그를 구성하고 대진표를 만드는 기능
 - [소식(블로그)](https://supportsmt.com/blog/): 대회 안내·운영 사례·기능 설명
