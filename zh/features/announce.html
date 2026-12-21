@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>羽毛球赛事AI场内广播：未到场·用球通知 | Supports</title>
-  <meta name="description" content="Supports AI场内广播把羽毛球赛场地传来的选手未到场和申请用球通知，用AI语音播报出来。女声·男声交替使用，全大写的英文名也按单词读出，同一支队伍不会重复呼叫。">
+  <meta name="description" content="Supports AI场内广播把羽毛球赛场地传来的选手未到场和申请用球通知，用AI语音播报出来。女声播报1次、男声播报1次，英文名也按单词读出，同一支队伍不会重复呼叫。">
   <meta name="robots" content="index,follow">
   <meta property="og:title" content="羽毛球赛事AI场内广播：未到场·用球通知 | Supports">
-  <meta property="og:description" content="Supports AI场内广播把羽毛球赛场地传来的选手未到场和申请用球通知，用AI语音播报出来。女声·男声交替使用，全大写的英文名也按单词读出，同一支队伍不会重复呼叫。">
+  <meta property="og:description" content="Supports AI场内广播把羽毛球赛场地传来的选手未到场和申请用球通知，用AI语音播报出来。女声播报1次、男声播报1次，英文名也按单词读出，同一支队伍不会重复呼叫。">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://supportsmt.com/assets/og_dobong46.jpg">
   <meta property="og:image:width" content="1200">
@@ -27,10 +27,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../css/tokens.css?v=20261210b">
-  <link rel="stylesheet" href="../../css/base.css?v=20261210b">
-  <link rel="stylesheet" href="../../css/layout.css?v=20261210b">
-  <link rel="stylesheet" href="../../css/components.css?v=20261210b">
+  <link rel="stylesheet" href="../../css/tokens.css?v=20261221a">
+  <link rel="stylesheet" href="../../css/base.css?v=20261221a">
+  <link rel="stylesheet" href="../../css/layout.css?v=20261221a">
+  <link rel="stylesheet" href="../../css/components.css?v=20261221a">
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
 {
@@ -76,7 +76,7 @@
       "name": "广播用什么声音？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "未到场广播按队伍交替使用女声和男声。申请用球使用另一种明快的声音。"
+        "text": "未到场广播和申请用球广播，都会把同一段内容先用女声播报1次，再用男声播报1次。"
       }
     },
     {
@@ -211,8 +211,8 @@
             </tbody>
           </table>
         </div>
-        <p>未到场广播按队伍交替使用女声和男声。上一支队伍用女声，下一支队伍就用男声。同一支队伍的同一段播报再次广播时，不更换声音。</p>
-        <p>申请用球使用与未到场广播不同的明快声音。</p>
+        <p>未到场广播会把同一段内容先用女声播报1次，再用男声播报1次。</p>
+        <p>申请用球也采用同样方式，女声播报1次、男声播报1次。</p>
       </div>
     </div>
   </section>
@@ -249,6 +249,43 @@
     </div>
   </section>
 
+  <!-- 현장 실증 — 제2회 도봉구 여성·청년회 배드민턴대회 (2026-12-21 추가) -->
+  <section class="section section--raise" id="field">
+    <div class="container">
+      <div class="op-qa op-qa--wide reveal">
+        <p class="eyebrow">In the Field · 2026.12.19–20</p>
+        <h2>选手没到场时，AI语音立即呼叫</h2>
+        <p>在第2届道峰区女性·青年会羽毛球赛（542支队伍 · 778场比赛）中，284次未到场呼叫全部由AI语音自动广播。在主席台寻找并呼叫选手的工作，由广播承担。</p>
+      </div>
+      <ol class="ops-steps ops-steps--4 reveal" aria-label="从未到场呼叫到比赛开始的流程">
+        <li><h3>“选手未到场”按钮</h3><p>由场地裁判在平板上点击。</p></li>
+        <li><h3>通知赛事本部</h3><p>运营台的对阵表界面会弹出通知。</p></li>
+        <li><h3>AI语音自动广播</h3><p>播报小组·俱乐部·选手·场地，女声1次、男声1次。</p></li>
+        <li><h3>比赛开始</h3><p>选手到场后，比赛开始。</p></li>
+      </ol>
+      <div class="op-split op-split--top">
+        <div class="op-qa reveal">
+          <h3 class="wy-sub">从赛事记录看未到场广播</h3>
+          <div class="op-table">
+            <table>
+              <thead><tr><th scope="col">项目</th><th scope="col">记录</th></tr></thead>
+              <tbody>
+                <tr><td>未到场呼叫自动广播</td><td>284次（周六152 · 周日132），涉及178场比赛</td></tr>
+                <tr><td>从通知弹出到广播结束</td><td>中位数21秒</td></tr>
+                <tr><td>从通知到比赛开始</td><td>可测得的247次的中位数为1分42秒</td></tr>
+                <tr><td>通知后5分钟内比赛开始的呼叫</td><td>247次中的203次（82%）</td></tr>
+                <tr><td>申请用球广播</td><td>3次</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>数字依据赛事运营记录（通知时间·广播结束时间·比赛开始时间）统计。到比赛开始所用的时间，按可测得的247次计算。</p>
+          <p><a class="op-inline-link" href="../tournaments.html#dobong-women-youth">查看赛事结果 →</a> · <a class="op-inline-link" href="../../blog/dobong-women-youth-result.html" hreflang="ko" title="此页面仅提供韩语版本">阅读运营回顾 →<span class="ko-only">（韩语）</span></a></p>
+        </div>
+        <div class="reveal"><figure class="op-shot"><img src="../../assets/tournament/t002_ops_desk.jpg" width="1200" height="900" alt="第2届道峰区女性·青年会羽毛球赛赛事本部——显示器和笔记本电脑上的Supports对阵界面，以及场地平板（画面内容和人脸已模糊处理）" loading="lazy"><figcaption>第2届道峰区女性·青年会羽毛球赛 · 赛事本部</figcaption></figure></div>
+      </div>
+    </div>
+  </section>
+
   <section class="section section--raise">
     <div class="container op-faq">
       <div class="op-qa">
@@ -263,7 +300,7 @@
           </div>
           <div class="faq-item">
             <h3>广播用什么声音？</h3>
-            <p>未到场广播按队伍交替使用女声和男声。申请用球使用另一种明快的声音。</p>
+            <p>未到场广播和申请用球广播，都会把同一段内容先用女声播报1次，再用男声播报1次。</p>
           </div>
           <div class="faq-item">
             <h3>选手名字是英文时怎么读？</h3>

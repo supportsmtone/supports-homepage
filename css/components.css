@@ -2758,3 +2758,44 @@ html:lang(zh-Hans) .case-cta .case__actions {
 html:lang(ja) .hero h1 .grad-text {
   white-space: nowrap;
 }
+
+/* ═══ 여성·청년회 대회 결과 반영 (2026-12-21) — 추가만, 기존 규칙 무변경 ═══ */
+/* 4단계 흐름(미출전 버튼 → 알림 → AI 음성 방송 → 경기 시작) */
+.ops-steps--4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* 지난 요강을 접어서 남기는 상자 */
+.wy-record {
+  margin-top: 26px;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-lg);
+  background: var(--bg-card);
+}
+
+.wy-record > summary {
+  padding: 16px 20px;
+  font-weight: 700;
+  cursor: pointer;
+  word-break: keep-all;
+}
+
+.wy-record[open] > summary {
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.wy-record > .wy-grid {
+  padding: clamp(16px, 3vw, 28px);
+}
+
+@media (max-width: 900px) {
+  .ops-steps--4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .ops-steps--4 {
+    grid-template-columns: 1fr;
+  }
+}

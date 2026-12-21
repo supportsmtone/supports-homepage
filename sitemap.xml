@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://supportsmt.com/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority>
+  <url><loc>https://supportsmt.com/</loc><lastmod>2026-12-21</lastmod><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/"/>
   </url>
-  <url><loc>https://supportsmt.com/tournaments.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+  <url><loc>https://supportsmt.com/tournaments.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/tournaments.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/tournaments.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/tournaments.html"/>
@@ -44,14 +44,14 @@
   </url>
   <url><loc>https://supportsmt.com/privacy.html</loc><lastmod>2026-12-10</lastmod><priority>0.1</priority></url>
   <url><loc>https://supportsmt.com/terms.html</loc><lastmod>2026-12-10</lastmod><priority>0.2</priority></url>
-  <url><loc>https://supportsmt.com/operators.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+  <url><loc>https://supportsmt.com/operators.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/operators.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/operators.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/operators.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/operators.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/operators.html"/>
   </url>
-  <url><loc>https://supportsmt.com/features/announce.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+  <url><loc>https://supportsmt.com/features/announce.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/features/announce.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/features/announce.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/features/announce.html"/>
@@ -65,17 +65,18 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/features/bracket.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/features/bracket.html"/>
   </url>
-  <url><loc>https://supportsmt.com/blog/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://supportsmt.com/blog/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://supportsmt.com/blog/what-is-supports.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://supportsmt.com/blog/dobong-women-youth-guide.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>https://supportsmt.com/en/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority>
+  <url><loc>https://supportsmt.com/blog/dobong-women-youth-guide.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://supportsmt.com/blog/dobong-women-youth-result.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://supportsmt.com/en/</loc><lastmod>2026-12-21</lastmod><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/"/>
   </url>
-  <url><loc>https://supportsmt.com/en/tournaments.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+  <url><loc>https://supportsmt.com/en/tournaments.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/tournaments.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/tournaments.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/tournaments.html"/>
@@ -110,14 +111,14 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/start.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/start.html"/>
   </url>
-  <url><loc>https://supportsmt.com/en/operators.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+  <url><loc>https://supportsmt.com/en/operators.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/operators.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/operators.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/operators.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/operators.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/operators.html"/>
   </url>
-  <url><loc>https://supportsmt.com/en/features/announce.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+  <url><loc>https://supportsmt.com/en/features/announce.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/features/announce.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/features/announce.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/features/announce.html"/>
@@ -131,14 +132,14 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/features/bracket.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/features/bracket.html"/>
   </url>
-  <url><loc>https://supportsmt.com/ja/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority>
+  <url><loc>https://supportsmt.com/ja/</loc><lastmod>2026-12-21</lastmod><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/"/>
   </url>
-  <url><loc>https://supportsmt.com/ja/tournaments.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+  <url><loc>https://supportsmt.com/ja/tournaments.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/tournaments.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/tournaments.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/tournaments.html"/>
@@ -173,14 +174,14 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/start.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/start.html"/>
   </url>
-  <url><loc>https://supportsmt.com/ja/operators.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+  <url><loc>https://supportsmt.com/ja/operators.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/operators.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/operators.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/operators.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/operators.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/operators.html"/>
   </url>
-  <url><loc>https://supportsmt.com/ja/features/announce.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+  <url><loc>https://supportsmt.com/ja/features/announce.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/features/announce.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/features/announce.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/features/announce.html"/>
@@ -194,14 +195,14 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/features/bracket.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/features/bracket.html"/>
   </url>
-  <url><loc>https://supportsmt.com/zh/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority>
+  <url><loc>https://supportsmt.com/zh/</loc><lastmod>2026-12-21</lastmod><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/"/>
   </url>
-  <url><loc>https://supportsmt.com/zh/tournaments.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+  <url><loc>https://supportsmt.com/zh/tournaments.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/tournaments.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/tournaments.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/tournaments.html"/>
@@ -236,14 +237,14 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/start.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/start.html"/>
   </url>
-  <url><loc>https://supportsmt.com/zh/operators.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority>
+  <url><loc>https://supportsmt.com/zh/operators.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/operators.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/operators.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/operators.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://supportsmt.com/zh/operators.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://supportsmt.com/operators.html"/>
   </url>
-  <url><loc>https://supportsmt.com/zh/features/announce.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+  <url><loc>https://supportsmt.com/zh/features/announce.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://supportsmt.com/features/announce.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://supportsmt.com/en/features/announce.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://supportsmt.com/ja/features/announce.html"/>
