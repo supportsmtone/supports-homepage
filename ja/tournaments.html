@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>バドミントン大会の受付・日程・対戦表｜Supports</title>
-  <meta name="description" content="第2回 道峰区 女性・青年会バドミントン大会（12月19日〜20日、タラグォン室内バドミントン場）で542チームが778試合をすべて終了。対戦表とスコアはアプリで。実績：第46回 道峰区庁長杯 663チーム・987試合。">
+  <meta name="description" content="対戦表、タブレットスコアボード、LIVEリアルタイムスコア、入賞結果・認定証。運営した大会：Supports杯、ソウルバス大会、道峰区庁長杯（663チーム・987試合）、道峰区 女性・青年会（542チーム・778試合）。">
   <meta name="robots" content="index,follow">
   <meta property="og:title" content="バドミントン大会の受付・日程・対戦表｜Supports">
-  <meta property="og:description" content="第2回 道峰区 女性・青年会バドミントン大会（12月19日〜20日、タラグォン室内バドミントン場）で542チームが778試合をすべて終了。対戦表とスコアはアプリで。実績：第46回 道峰区庁長杯 663チーム・987試合。">
+  <meta property="og:description" content="対戦表、タブレットスコアボード、LIVEリアルタイムスコア、入賞結果・認定証。運営した大会：Supports杯、ソウルバス大会、道峰区庁長杯（663チーム・987試合）、道峰区 女性・青年会（542チーム・778試合）。">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://supportsmt.com/assets/tournament/t002_result_og.jpg">
   <meta property="og:image:width" content="1200">
@@ -27,10 +27,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/tokens.css?v=20261221a">
-  <link rel="stylesheet" href="../css/base.css?v=20261221a">
-  <link rel="stylesheet" href="../css/layout.css?v=20261221a">
-  <link rel="stylesheet" href="../css/components.css?v=20261221a">
+  <link rel="stylesheet" href="../css/tokens.css?v=20261222a">
+  <link rel="stylesheet" href="../css/base.css?v=20261222a">
+  <link rel="stylesheet" href="../css/layout.css?v=20261222a">
+  <link rel="stylesheet" href="../css/components.css?v=20261222a">
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
   {
@@ -153,15 +153,21 @@
     <div class="orbs" aria-hidden="true"><div class="orb orb--violet"></div><div class="orb orb--cyan"></div></div>
     <div class="container page-hero__grid">
       <div>
-        <p class="eyebrow">TAB 04 · 大会</p>
-        <h1>参加申込みから決勝まで、<br>大会のすべてがアプリの中に</h1>
+        <p class="eyebrow">大会</p>
+        <h1>対戦表から認定証まで、<br>大会をひとつの場所で</h1>
         <p class="page-hero__lead">
-          紙の対戦表を探し回る時代は終わりました。要項・参加者・対戦表・タイムテーブル・入賞結果、5つのタブでバドミントン大会が手のひらに収まります。
+          対戦表、スコアボード、LIVEリアルタイムスコア、入賞結果、認定証。Supportsが実際の大会で使っている5つの機能と、その機能で運営した大会をまとめました。
         </p>
         <div class="page-hero__chips">
-          <span class="chip">詳細 <b>5</b>タブ</span>
-          <span class="chip">級 <b>A–E</b> フィルター</span>
-          <span class="chip">リアルタイムスコア</span>
+          <a class="chip" href="#f-bracket">対戦表</a>
+          <a class="chip" href="#f-scoreboard">スコアボード</a>
+          <a class="chip" href="#f-live">LIVE</a>
+          <a class="chip" href="#f-awards">入賞結果</a>
+          <a class="chip" href="#f-cert">認定証</a>
+        </div>
+        <div class="op-linkrow">
+          <a class="btn btn--violet" href="#references">運営した大会を見る</a>
+          <a class="btn btn--ghost" href="operators.html">大会運営を任せる</a>
         </div>
       </div>
       <div class="split__media">
@@ -170,13 +176,267 @@
     </div>
   </section>
 
-  <!-- 대회 결과 — 제2회 도봉구 여성·청년회 배드민턴대회 (2026.12.19~20 종료, 2026-12-21 결과 반영) -->
-  <section class="section" id="dobong-women-youth" aria-labelledby="wy-title">
+  <!-- 메인 기능 5개 (2026-12-22 재구성: 기능 → 운영한 대회 순) -->
+  <section class="section" id="features">
     <div class="container">
       <div class="sec-head reveal">
-        <p class="eyebrow">Result · 2026.12.19–20</p>
+        <p class="eyebrow">Features</p>
+        <h2>大会で使う5つの機能</h2>
+        <p>大会が進む順に並べています。対戦表を組み、コートでスコアを入力し、アプリで見て、結果と認定証で締めくくります。</p>
+      </div>
+      <div class="feat-cards reveal">
+        <article class="op-card" id="f-bracket">
+          <div class="op-card__body">
+            <span class="op-card__num">01 · 対戦表</span>
+            <h3>対戦表</h3>
+            <p>種目別の予選リーグと決勝トーナメントの対戦表を作り、試合時間とコートを割り当てます。選手はアプリの対戦表とタイムテーブルで自分の試合を探せます。</p>
+            <a class="op-card__go" href="features/bracket.html">対戦表を詳しく見る</a>
+          </div>
+        </article>
+        <article class="op-card" id="f-scoreboard">
+          <div class="op-card__body">
+            <span class="op-card__num">02 · スコアボード</span>
+            <h3>コートのタブレットスコアボード</h3>
+            <p>審判がコートのタブレットでスコアを入力します。選手の未出場とシャトル要請も、ボタンで運営席に知らせます。</p>
+            <a class="op-card__go" href="#scoreboard">スコアボードを詳しく見る</a>
+          </div>
+        </article>
+        <article class="op-card" id="f-live">
+          <div class="op-card__body">
+            <span class="op-card__num">03 · LIVE</span>
+            <h3>LIVEリアルタイムスコア</h3>
+            <p>入力したスコアは、アプリの対戦表にすぐ表示されます。大会当日は、自分の試合日程と同じサークルの友だちの試合をひとつの画面で見られます。</p>
+          </div>
+        </article>
+        <article class="op-card" id="f-awards">
+          <div class="op-card__body">
+            <span class="op-card__num">04 · 入賞結果</span>
+            <h3>種目別の入賞結果</h3>
+            <p>結果が確定すると、種目別の入賞チームがアプリの入賞結果タブに表示されます。</p>
+          </div>
+        </article>
+        <article class="op-card" id="f-cert">
+          <div class="op-card__body">
+            <span class="op-card__num">05 · 認定証</span>
+            <h3>入賞認定証</h3>
+            <p>入賞結果で確定したチームをタップすると、入賞認定証が開きます。カカオトーク・SMS・リンクで共有でき、マイページの大会履歴からもう一度見られます。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 코트 태블릿 점수 입력 (2026-12-01 추가, 2026-12-22 실시간 점수 흐름과 합침) -->
+  <section class="section section--raise" id="scoreboard">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Scoreboard · Live Score</p>
+        <h2>コートのタブレットスコアボードは、何をするものですか？</h2>
+        <p>Supportsスコアボードは、コートに置いたタブレットで審判がスコアを入力するアプリです。入力したスコアは、運営席の対戦表と選手のアプリの対戦表にすぐ反映されます。</p>
+      </div>
+      <div class="flow reveal">
+        <div class="flow__node"><h3>タブレットスコアボード</h3><p>コートごとに審判がスコアを入力</p></div>
+        <div class="flow__arrow" aria-hidden="true">→</div>
+        <div class="flow__node"><h3>リアルタイム同期</h3><p>試合データを即時に更新</p></div>
+        <div class="flow__arrow" aria-hidden="true">→</div>
+        <div class="flow__node"><h3>自分のアプリの対戦表</h3><p>スコア・勝敗をリアルタイムに反映</p></div>
+      </div>
+      <div class="op-cards op-gap-top reveal">
+        <article class="op-card">
+          <div class="op-card__body">
+            <span class="op-card__num">01</span>
+            <h3>スコア入力</h3>
+            <p>コートのタブレットで試合のスコアを入力します。入力したスコアは、すぐにアプリに表示されます。</p>
+          </div>
+        </article>
+        <article class="op-card">
+          <div class="op-card__body">
+            <span class="op-card__num">02</span>
+            <h3>運営席への通知</h3>
+            <p>「選手未出場」「シャトル要請」「呼び出し」をタブレットで押すと、運営席に通知が届きます。送信後は、画面中央に「運営席に通知を送りました」という確認ウィンドウが表示されます。</p>
+          </div>
+        </article>
+        <article class="op-card">
+          <div class="op-card__body">
+            <span class="op-card__num">03</span>
+            <h3>不戦敗・棄権の処理</h3>
+            <p>タブレットで不戦敗と棄権を処理します。処理の結果は運営席の画面に反映されます。</p>
+          </div>
+        </article>
+      </div>
+      <ul class="op-notes">
+        <li>通知の送信中は、シャトル要請・呼び出し・棄権のボタンがロックされます。</li>
+        <li>未出場とシャトル要請の通知は、AI場内アナウンスにつながります。<a href="features/announce.html">AI場内アナウンス →</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 참가자 흐름 (2026-12-22: 기존 신청·D-day 설명을 한 줄 흐름으로 줄임) -->
+  <section class="section" id="players">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">For Players</p>
+        <h2>参加者はアプリをこう使います</h2>
+      </div>
+      <ol class="ops-steps ops-steps--4 reveal" aria-label="参加者がアプリで大会を利用する流れ">
+        <li><h3>要項の確認</h3><p>大会詳細で要項・会場・受付日を確認します。</p></li>
+        <li><h3>参加申込み</h3><p>申込みボタンから受付します。同じ条件での重複申込みは自動でブロックします。</p></li>
+        <li><h3>ホームのD-day</h3><p>申し込んだ大会は、ホーム上部のLIVEバナーにD-dayとともに表示されます。</p></li>
+        <li><h3>自分の試合を探す</h3><p>タイムテーブルをチーム名・選手名で検索し、コートで絞り込めます。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 운영한 대회 목록 (2026-12-22 추가: 대회별로 구분) -->
+  <section class="section section--raise" id="references">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">References</p>
+        <h2>Supportsが運営した大会</h2>
+        <p>大会ごとに、規模もSupportsが担当した業務も異なります。カードを押すと、各大会の記録に移動します。</p>
+      </div>
+      <div class="ref-cards reveal">
+        <a class="ref-card" href="#event">
+          <img src="../assets/tournament/award5.jpg" width="750" height="1000" alt="第2回 Supports杯 全国バドミントン大会の優勝表彰（顔はぼかし処理）" loading="lazy" style="object-position: center 55%;">
+          <div class="ref-card__body">
+            <span class="ref-card__num">01</span>
+            <h3>第2回 Supports杯 全国バドミントン大会</h3>
+            <p class="ref-card__meta">2026年9月5日 · 抱川（ポチョン）加山体育センター</p>
+            <p class="ref-card__stat">Supports主催・運営</p>
+            <p>Supportsが自ら開催した大会</p>
+          </div>
+        </a>
+        <a class="ref-card" href="#event-bus">
+          <img src="../assets/tournament/bus_desk1.jpg" width="1200" height="615" alt="ソウルバス バドミントン大会の本部運営デスク（画面の内容は非表示）" loading="lazy">
+          <div class="ref-card__body">
+            <span class="ref-card__num">02</span>
+            <h3>ソウルバス バドミントン大会</h3>
+            <p class="ref-card__meta">2026.10.09</p>
+            <p class="ref-card__stat">80チーム · 126試合 · 10コート</p>
+            <p>対戦表の作成と試合運営を担当した大会</p>
+          </div>
+        </a>
+        <a class="ref-card" href="#dobong">
+          <img src="../assets/tournament/dobong46_court.jpg" width="1080" height="880" alt="第46回 道峰区庁長杯バドミントン大会の横断幕とコート（人物の顔はぼかし処理）" loading="lazy" style="object-position: center 38%;">
+          <div class="ref-card__body">
+            <span class="ref-card__num">03</span>
+            <h3>第46回 道峰区庁長杯バドミントン大会</h3>
+            <p class="ref-card__meta">2026年10月24日〜25日 · タラグォン室内バドミントン場</p>
+            <p class="ref-card__stat">663チーム · 987試合 · 82種目</p>
+            <p>ポスターからアプリの対戦表までサポートした大会</p>
+          </div>
+        </a>
+        <a class="ref-card" href="#dobong-women-youth">
+          <img src="../assets/tournament/t002_court_sat.jpg" width="1200" height="900" alt="第2回 道峰区 女性・青年会バドミントン大会の横断幕とコート（人物の顔はぼかし処理）" loading="lazy">
+          <div class="ref-card__body">
+            <span class="ref-card__num">04 <em>最新</em></span>
+            <h3>第2回 道峰区 女性・青年会バドミントン大会</h3>
+            <p class="ref-card__meta">2026年12月19日〜20日 · タラグォン室内バドミントン場</p>
+            <p class="ref-card__stat">542チーム · 778試合 · 62種目</p>
+            <p>未出場の呼び出し284件をAI音声でアナウンスした大会</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 레퍼런스 01 — 제2회 써포츠배 전국 배드민턴 대회 (2026.09.05) -->
+  <section class="section ref-sec" id="event">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Reference 01 · 2026.09.05</p>
+        <h2>第2回 Supports杯 全国バドミントン大会</h2>
+        <p>2026年9月5日、抱川（ポチョン）の加山体育センターでSupportsが自ら開催した大会です。体育館の手配、級別のリーグ、リアルタイムスコアボード、優勝・準優勝の表彰まで、すべての過程をSupportsが運営しました。</p>
+      </div>
+      <div class="event-hero reveal">
+        <img src="../assets/tournament/court2.jpg" alt="第2回 Supports杯バドミントン大会の試合会場 — 複数コートでの運営" loading="lazy">
+        <div class="event-hero__overlay">
+          <span class="event-hero__badge"><b>●</b> 第2回 Supports杯 全国バドミントン大会</span>
+          <h3>リアルタイムスコアボードで運営する、本物の大会</h3>
+          <p>アプリで作成した対戦表が、会場のタブレットスコアボードとリアルタイムで連動します。</p>
+        </div>
+      </div>
+      <div class="award-grid reveal">
+        <figure><img src="../assets/tournament/award5.jpg" alt="Supports杯の優勝表彰" loading="lazy"><figcaption>🏆 優勝</figcaption></figure>
+        <figure><img src="../assets/tournament/award6.jpg" alt="Supports杯の準優勝表彰" loading="lazy"><figcaption>🥈 準優勝</figcaption></figure>
+        <figure><img src="../assets/tournament/award2.jpg" alt="Supports杯の準優勝表彰" loading="lazy"><figcaption>🥈 準優勝</figcaption></figure>
+        <figure><img src="../assets/tournament/award4.jpg" alt="Supports杯の参加賞 — 全敗・予選敗退賞" loading="lazy"><figcaption>😎 全敗・予選敗退賞</figcaption></figure>
+      </div>
+      <p class="photo-note" style="color:var(--text-2)">第2回 Supports杯 全国バドミントン大会（2026年9月5日）の会場 · 参加者の顔と名前はぼかし処理しています · 写真の掲載停止のご依頼：<a href="mailto:tjvhcm@gmail.com" style="text-decoration:underline">tjvhcm@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- 레퍼런스 02 — 서울 버스 배드민턴 대회 (2026.10.09) -->
+  <section class="section section--raise ref-sec" id="event-bus">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Reference 02 · 2026.10.09</p>
+        <h2>ソウルバス バドミントン大会</h2>
+        <p>2026年10月9日に開かれた大会の対戦表作成と試合運営をSupportsが担当しました。参加者名簿から対戦・試合時間・コートを自動で割り当て、10面のコートのタブレットスコアボードで入力したスコアが、アプリの対戦表にすぐ反映されました。<strong>126試合すべてを当日に完了。</strong></p>
+      </div>
+      <div class="event-stats reveal">
+        <div class="event-stat"><b>80</b><span>参加チーム</span></div>
+        <div class="event-stat"><b>126</b><span>試合</span></div>
+        <div class="event-stat"><b>10</b><span>コート</span></div>
+      </div>
+      <div class="photo-mosaic reveal">
+        <figure class="wide"><img src="../assets/tournament/bus_desk1.jpg" width="1200" height="615" alt="ソウルバス バドミントン大会の本部運営デスク — モニターとノートPCに表示したSupportsの対戦管理画面（画面の内容は非表示）" loading="lazy"><figcaption>大会本部 · 対戦管理</figcaption></figure>
+        <figure><img src="../assets/tournament/bus_desk2.jpg" width="1000" height="750" alt="大会本部のテーブルに置かれた、コート別のタブレットスコアボードと運営用ノートPC（画面の内容は非表示）" loading="lazy"><figcaption>コート別のタブレットスコアボード</figcaption></figure>
+        <figure><img src="../assets/tournament/bus_award1.jpg" width="1000" height="750" alt="ソウルバス バドミントン大会の優勝表彰 — Supportsのフォトウォールの前で、優勝ボードと副賞を持つ2人の参加者（顔はモザイク処理）" loading="lazy"><figcaption>🏆 ソウルバス大会 · 優勝</figcaption></figure>
+        <figure><img src="../assets/tournament/bus_award2.jpg" width="1000" height="750" alt="ソウルバス バドミントン大会の優勝表彰 — Supportsのフォトウォール前の優勝チーム（顔はモザイク処理）" loading="lazy"><figcaption>🏆 ソウルバス大会 · 優勝</figcaption></figure>
+        <figure><img src="../assets/tournament/bus_award3.jpg" width="1000" height="750" alt="ソウルバス バドミントン大会の優勝表彰 — 優勝ボードと副賞を持つ参加者たち（顔はモザイク処理）" loading="lazy"><figcaption>🏆 ソウルバス大会 · 優勝</figcaption></figure>
+      </div>
+      <p class="photo-note" style="color:var(--text-2)">ソウルバス バドミントン大会（2026年10月9日）の会場 · 参加者の顔と名前・所属、運営画面は個人情報保護のため隠しています · 写真の掲載停止のご依頼：<a href="mailto:tjvhcm@gmail.com" style="text-decoration:underline">tjvhcm@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- 레퍼런스 03 — 제46회 도봉구청장기 배드민턴대회 (2026.10.24~25, 2026-10-27 추가) -->
+  <section class="section ref-sec" id="dobong">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Reference 03 · 2026.10.24–25</p>
+        <h2>第46回 道峰区庁長杯バドミントン大会</h2>
+        <p>2026年10月24日（土）〜25日（日）の2日間、タラグォン室内バドミントン場で開かれた大会の運営をSupportsがサポートしました。ポスターと参加受付から、対戦表の作成、コートのタブレットでのスコア入力、アプリのリアルタイム対戦表まで、ひとつの流れでつながりました。<strong>663チームが参加し、987試合をすべて終えました。</strong></p>
+      </div>
+      <div class="event-stats reveal">
+        <div class="event-stat"><b>663</b><span>参加チーム</span></div>
+        <div class="event-stat"><b>987</b><span>試合 · すべて終了</span></div>
+        <div class="event-stat"><b>13</b><span>コート · 2日間</span></div>
+        <div class="event-stat"><b>82</b><span>種目（年代・級別）</span></div>
+        <div class="event-stat event-stat--wide"><b>965</b><span>試合のスコアをコートのタブレットで入力</span></div>
+      </div>
+      <ol class="ops-steps reveal" aria-label="Supportsが担当した運営ステップ">
+        <li><h3>ポスター制作</h3><p>大会を告知するポスターを制作しました。</p></li>
+        <li><h3>参加受付</h3><p>クラブ別の参加受付フォームを用意しました。</p></li>
+        <li><h3>対戦表・コート割り当て</h3><p>82種目の対戦表と、試合時間・コートを組みました。</p></li>
+        <li><h3>コートのタブレットでスコア入力</h3><p>13面のコートで、審判がその場でスコアを入力しました。</p></li>
+        <li><h3>アプリのリアルタイム対戦表</h3><p>スコアが本部席の画面とSupportsアプリに同時に反映されました。</p></li>
+      </ol>
+      <div class="event-hero reveal">
+        <img src="../assets/tournament/dobong46_court.jpg" width="1080" height="880" alt="第46回 道峰区庁長杯バドミントン大会の横断幕と、タラグォン室内バドミントン場のコート（人物の顔はぼかし処理）" loading="lazy" style="object-position: center 38%;">
+        <div class="event-hero__overlay">
+          <span class="event-hero__badge"><b>●</b> 第46回 道峰区庁長杯バドミントン大会</span>
+          <h3>2026年10月24日〜25日 · タラグォン室内バドミントン場</h3>
+          <p>13面のコート、2日間、987試合。コートで入力したスコアが、アプリの対戦表にすぐ反映されました。</p>
+        </div>
+      </div>
+      <div class="photo-mosaic reveal">
+        <figure class="wide"><img src="../assets/tournament/dobong46_opening.jpg" width="1080" height="620" alt="開会式 — 大会の横断幕の下、体育館のフロアに集まった参加者たち（人物はすべてぼかし処理）" loading="lazy"><figcaption>開会式</figcaption></figure>
+        <figure class="contain"><img src="../assets/tournament/dobong46_poster.jpg" width="1080" height="1350" alt="Supportsが制作した第46回 道峰区庁長杯バドミントン大会のポスター — 10月24日〜25日 タラグォン室内バドミントン場（ポスターの人物はAI生成画像、担当者の連絡先は非表示）" loading="lazy"><figcaption>Supportsが制作した大会ポスター</figcaption></figure>
+        <figure><img src="../assets/tournament/dobong46_match.jpg" width="1080" height="600" alt="コートの外から試合を見守る参加者の後ろ姿と、試合中のコート（顔はぼかし処理）" loading="lazy"><figcaption>13面のコートで同時に</figcaption></figure>
+        <figure class="wide"><img src="../assets/tournament/dobong46_award.jpg" width="1080" height="596" alt="表彰式 — 大会の横断幕の下に並ぶ入賞チーム（顔はぼかし処理、賞金の表記は非表示）" loading="lazy"><figcaption>82種目の表彰</figcaption></figure>
+      </div>
+      <p class="photo-note" style="color:var(--text-2)">主催 道峰区体育会 · 主管 道峰区バドミントン協会 · Supportsは大会運営をサポートしました · 写真の顔はぼかし処理し、賞金の表記と担当者の連絡先は隠しています · 写真の掲載停止のご依頼：<a href="mailto:tjvhcm@gmail.com" style="text-decoration:underline">tjvhcm@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- 레퍼런스 04 — 제2회 도봉구 여성·청년회 배드민턴대회 (2026.12.19~20 종료, 2026-12-21 결과 반영) -->
+  <section class="section section--raise ref-sec" id="dobong-women-youth" aria-labelledby="wy-title">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Reference 04 · 2026.12.19–20</p>
         <span class="open-flag"><b>●</b> 大会終了 · 778試合すべて終了</span>
-        <h2 id="wy-title">2日間で778試合、<br>女性・青年会の大会を最後まで進行しました</h2>
+        <h2 id="wy-title">第2回 道峰区 女性・青年会バドミントン大会</h2>
         <p>第2回 道峰区 女性・青年会バドミントン大会が、2026年12月19日（土）〜20日（日）にタラグォン室内バドミントン場で開催されました。542チームが62種目で778試合をすべて終えました。<strong>Supportsは、対戦表の作成、コートのタブレットでのスコア入力、AI場内アナウンス、アプリのリアルタイム対戦表で大会運営をサポートしました。</strong></p>
       </div>
       <div class="event-stats reveal">
@@ -257,7 +517,14 @@
           </div>
         </div>
       </details>
+      <p class="op-linkrow">もっと見る → <a class="op-inline-link" href="../blog/dobong-women-youth-result.html" hreflang="ko" title="このページは韓国語のみで提供しています">運営レポートを読む<span class="ko-only">（韓国語）</span></a> · <a class="op-inline-link" href="https://www.instagram.com/supportsmt_official/p/DhO7KRcGT6e/" target="_blank" rel="noopener">Instagramの写真</a> · <a class="op-inline-link" href="https://www.instagram.com/supportsmt_official/reel/DhO7UJXvahQ/" target="_blank" rel="noopener">未出場アナウンスの動画（リール）</a> · <a class="op-inline-link" href="https://play-supportsmt-com.web.app/tournament/T-20261219-002" target="_blank" rel="noopener">Supportsアプリで大会を見る</a></p>
+      <p class="photo-note" style="color:var(--text-2)">リール動画のアナウンス音声は、同じ音声で仮名を使って再現したものです。</p>
+    </div>
+  </section>
 
+  <!-- 주최자 문의 (2026-12-22: 대회별로 흩어져 있던 문의 상자를 한 곳으로) -->
+  <section class="section" id="inquiry">
+    <div class="container">
       <div class="case-cta reveal">
         <div>
           <h3>ご参加ありがとうございました。次の大会も、Supportsと一緒に準備しませんか</h3>
@@ -265,183 +532,9 @@
         </div>
         <div class="case__actions">
           <a class="btn btn--violet" href="mailto:tjvhcm@gmail.com?subject=%5B%E3%81%8A%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%5D%20Supports%20%E5%A4%A7%E4%BC%9A%E9%81%8B%E5%96%B6&amp;body=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%82Supports%E3%81%AE%E5%A4%A7%E4%BC%9A%E9%81%8B%E5%96%B6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%81%E3%81%8A%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E3%82%92%E3%81%8A%E9%A1%98%E3%81%84%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%0A%0A1.%20%E5%A4%A7%E4%BC%9A%E5%90%8D%EF%BC%9A%0A2.%20%E7%A8%AE%E7%9B%AE%EF%BC%9A%0A3.%20%E9%96%8B%E5%82%AC%E4%BA%88%E5%AE%9A%E6%97%A5%E6%99%82%E3%83%BB%E4%BC%9A%E5%A0%B4%EF%BC%9A%0A4.%20%E5%8F%82%E5%8A%A0%E4%BA%88%E5%AE%9A%E3%83%81%E3%83%BC%E3%83%A0%E6%95%B0%EF%BC%9A%0A5.%20%E5%BF%85%E8%A6%81%E3%81%AA%E6%A5%AD%E5%8B%99%EF%BC%88%E8%A9%B2%E5%BD%93%E3%81%99%E3%82%8B%E3%82%82%E3%81%AE%E3%82%92%E6%AE%8B%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%EF%BC%89%EF%BC%9A%0A%20-%20%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%0A%20-%20%E5%8F%82%E5%8A%A0%E5%8F%97%E4%BB%98%0A%20-%20%E5%AF%BE%E6%88%A6%E8%A1%A8%0A%20-%20%E3%82%B3%E3%83%BC%E3%83%88%E3%81%AE%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E3%82%B9%E3%82%B3%E3%82%A2%E3%83%9C%E3%83%BC%E3%83%89%0A%20-%20AI%E5%A0%B4%E5%86%85%E3%82%A2%E3%83%8A%E3%82%A6%E3%83%B3%E3%82%B9%0A%20-%20%E3%82%A2%E3%83%97%E3%83%AALIVE%0A6.%20%E3%81%94%E6%8B%85%E5%BD%93%E8%80%85%E3%81%AE%E3%81%8A%E5%90%8D%E5%89%8D%E3%83%BB%E9%80%A3%E7%B5%A1%E5%85%88%EF%BC%9A%0A7.%20%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%9A%0A" data-quote-open>お見積もりのお問い合わせ</a>
-          <a class="btn btn--ghost" href="../blog/dobong-women-youth-result.html" hreflang="ko" title="このページは韓国語のみで提供しています">運営レポートを読む<span class="ko-only">（韓国語）</span></a>
+          <a class="btn btn--ghost" href="operators.html">大会運営について詳しく見る</a>
         </div>
       </div>
-      <p class="op-linkrow">大会の対戦表と結果はアプリで → <a class="op-inline-link" href="https://play-supportsmt-com.web.app/tournament/T-20261219-002" target="_blank" rel="noopener">Supportsアプリで大会を見る</a> · 大会の運営を任せたい主催者の方は → <a class="op-inline-link" href="operators.html">バドミントン大会運営代行のご案内</a></p>
-    </div>
-  </section>
-
-  <section class="section section--raise">
-    <div class="container">
-      <div class="split reveal">
-        <div class="split__body">
-          <h3>要項の確認から申込みまで3分</h3>
-          <p>大会詳細には要項・会場・受付日・参加費がまとめられていて、申込みボタンからすぐに受付できます。受付状況や組分けも同じ画面で確認できます。</p>
-          <ul class="split__points">
-            <li>大会要項・参加者情報・対戦表・タイムテーブル・入賞結果の5タブ</li>
-            <li>申込みから返金の依頼までアプリで</li>
-            <li>同じ条件での重複申込みは自動でブロック</li>
-          </ul>
-        </div>
-        <div class="split__media">
-          <div class="phone phone--sm"><img src="../assets/app2/tournament_detail.png" alt="大会詳細 — 要項・5つのタブ・申込みボタン" loading="lazy"></div>
-        </div>
-      </div>
-
-      <div class="split split--flip reveal">
-        <div class="split__body">
-          <h3>自分の大会は、ホームでD-dayからチェック</h3>
-          <p>参加申込みをした大会は、ホーム上部のLIVEバナーにD-dayとともに表示されます。大会当日は、タイムテーブルでチーム名・コートから自分の試合をすぐに見つけられます。</p>
-          <ul class="split__points">
-            <li>ホームのLIVEバナー — 自分の大会のD-dayカウント</li>
-            <li>タイムテーブルでチーム名・選手名を検索、コートで絞り込み</li>
-            <li>試合ごとの時間・コート・組の情報を表示</li>
-          </ul>
-        </div>
-        <div class="split__media">
-          <div class="phone phone--sm"><img src="../assets/app2/home.png" alt="ホーム画面のLIVEバナー — 自分の大会のD-day表示" loading="lazy"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="sec-head reveal">
-        <p class="eyebrow">Live Score</p>
-        <h2>審判が入力すると、<br>自分のスマホですぐに見られます</h2>
-        <p>コート脇のタブレットスコアボードとアプリは、同じデータを見ています。対戦表の作成からコート・時間の割り当てまでは、運営システムが自動で処理します。</p>
-      </div>
-      <div class="flow reveal">
-        <div class="flow__node"><h3>タブレットスコアボード</h3><p>コートごとに審判がスコアを入力</p></div>
-        <div class="flow__arrow" aria-hidden="true">→</div>
-        <div class="flow__node"><h3>リアルタイム同期</h3><p>試合データを即時に更新</p></div>
-        <div class="flow__arrow" aria-hidden="true">→</div>
-        <div class="flow__node"><h3>自分のアプリの対戦表</h3><p>スコア・勝敗をリアルタイムに反映</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 운영 사례 — 제46회 도봉구청장기 배드민턴대회 (2026.10.24~25, 2026-10-27 추가) -->
-  <section class="section section--raise" id="dobong">
-    <div class="container">
-      <div class="sec-head reveal">
-        <p class="eyebrow">Case · 2026.10.24–25</p>
-        <h2>ポスター制作から大会運営まで、<br>第46回 道峰区庁長杯バドミントン大会</h2>
-        <p>2026年10月24日（土）〜25日（日）の2日間、タラグォン室内バドミントン場で開かれた大会の運営をSupportsがサポートしました。ポスターと参加受付から、対戦表の作成、コートのタブレットでのスコア入力、アプリのリアルタイム対戦表まで、ひとつの流れでつながりました。<strong>663チームが参加し、987試合をすべて終えました。</strong></p>
-      </div>
-      <div class="event-stats reveal">
-        <div class="event-stat"><b>663</b><span>参加チーム</span></div>
-        <div class="event-stat"><b>987</b><span>試合 · すべて終了</span></div>
-        <div class="event-stat"><b>13</b><span>コート · 2日間</span></div>
-        <div class="event-stat"><b>82</b><span>種目（年代・級別）</span></div>
-        <div class="event-stat event-stat--wide"><b>965</b><span>試合のスコアをコートのタブレットで入力</span></div>
-      </div>
-      <ol class="ops-steps reveal" aria-label="Supportsが担当した運営ステップ">
-        <li><h3>ポスター制作</h3><p>大会を告知するポスターを制作しました。</p></li>
-        <li><h3>参加受付</h3><p>クラブ別の参加受付フォームを用意しました。</p></li>
-        <li><h3>対戦表・コート割り当て</h3><p>82種目の対戦表と、試合時間・コートを組みました。</p></li>
-        <li><h3>コートのタブレットでスコア入力</h3><p>13面のコートで、審判がその場でスコアを入力しました。</p></li>
-        <li><h3>アプリのリアルタイム対戦表</h3><p>スコアが本部席の画面とSupportsアプリに同時に反映されました。</p></li>
-      </ol>
-      <div class="event-hero reveal">
-        <img src="../assets/tournament/dobong46_court.jpg" width="1080" height="880" alt="第46回 道峰区庁長杯バドミントン大会の横断幕と、タラグォン室内バドミントン場のコート（人物の顔はぼかし処理）" loading="lazy" style="object-position: center 38%;">
-        <div class="event-hero__overlay">
-          <span class="event-hero__badge"><b>●</b> 第46回 道峰区庁長杯バドミントン大会</span>
-          <h3>2026年10月24日〜25日 · タラグォン室内バドミントン場</h3>
-          <p>13面のコート、2日間、987試合。コートで入力したスコアが、アプリの対戦表にすぐ反映されました。</p>
-        </div>
-      </div>
-      <div class="photo-mosaic reveal">
-        <figure class="wide"><img src="../assets/tournament/dobong46_opening.jpg" width="1080" height="620" alt="開会式 — 大会の横断幕の下、体育館のフロアに集まった参加者たち（人物はすべてぼかし処理）" loading="lazy"><figcaption>開会式</figcaption></figure>
-        <figure class="contain"><img src="../assets/tournament/dobong46_poster.jpg" width="1080" height="1350" alt="Supportsが制作した第46回 道峰区庁長杯バドミントン大会のポスター — 10月24日〜25日 タラグォン室内バドミントン場（ポスターの人物はAI生成画像、担当者の連絡先は非表示）" loading="lazy"><figcaption>Supportsが制作した大会ポスター</figcaption></figure>
-        <figure><img src="../assets/tournament/dobong46_match.jpg" width="1080" height="600" alt="コートの外から試合を見守る参加者の後ろ姿と、試合中のコート（顔はぼかし処理）" loading="lazy"><figcaption>13面のコートで同時に</figcaption></figure>
-        <figure class="wide"><img src="../assets/tournament/dobong46_award.jpg" width="1080" height="596" alt="表彰式 — 大会の横断幕の下に並ぶ入賞チーム（顔はぼかし処理、賞金の表記は非表示）" loading="lazy"><figcaption>82種目の表彰</figcaption></figure>
-      </div>
-      <p class="photo-note" style="color:var(--text-2)">主催 道峰区体育会 · 主管 道峰区バドミントン協会 · Supportsは大会運営をサポートしました · 写真の顔はぼかし処理し、賞金の表記と担当者の連絡先は隠しています · 写真の掲載停止のご依頼：<a href="mailto:tjvhcm@gmail.com" style="text-decoration:underline">tjvhcm@gmail.com</a></p>
-      <div class="case-cta reveal">
-        <div>
-          <h3>ご参加ありがとうございました。次の大会も、Supportsと一緒に準備しませんか</h3>
-          <p>ポスター・参加受付・対戦表の作成・コートのタブレットでのスコア入力・アプリのリアルタイム対戦表。必要なステップだけを選んでお問い合わせいただけます。</p>
-        </div>
-        <div class="case__actions">
-          <a class="btn btn--violet" href="mailto:tjvhcm@gmail.com?subject=%5B%E5%A4%A7%E4%BC%9A%E9%81%8B%E5%96%B6%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%5D%20Supports%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8&amp;body=%E5%A4%A7%E4%BC%9A%E5%90%8D%E3%83%BB%E7%A8%AE%E7%9B%AE%EF%BC%9A%0A%E9%96%8B%E5%82%AC%E4%BA%88%E5%AE%9A%E6%97%A5%E6%99%82%E3%83%BB%E4%BC%9A%E5%A0%B4%EF%BC%9A%0A%E5%8F%82%E5%8A%A0%E4%BA%88%E5%AE%9A%E3%83%81%E3%83%BC%E3%83%A0%E6%95%B0%EF%BC%9A%0A%E5%BF%85%E8%A6%81%E3%81%AA%E6%A5%AD%E5%8B%99%EF%BC%88%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E5%8F%97%E4%BB%98%E3%83%BB%E5%AF%BE%E6%88%A6%E8%A1%A8%E3%83%BB%E3%82%B9%E3%82%B3%E3%82%A2%E3%83%9C%E3%83%BC%E3%83%89%E3%83%BB%E3%82%A2%E3%83%97%E3%83%AALIVE%EF%BC%89%EF%BC%9A%0A%E3%81%94%E6%8B%85%E5%BD%93%E8%80%85%E3%81%AE%E9%80%A3%E7%B5%A1%E5%85%88%EF%BC%9A%0A">大会運営のお問い合わせ</a>
-          <a class="btn btn--ghost" href="#download-cta">アプリをインストール</a>
-        </div>
-      </div>
-      <p class="op-linkrow">大会の運営を任せたい主催者の方は → <a class="op-inline-link" href="operators.html">バドミントン大会運営代行のご案内</a></p>
-    </div>
-  </section>
-
-  <!-- 코트 태블릿 점수 입력 (2026-12-01 추가) -->
-  <section class="section" id="scoreboard">
-    <div class="container">
-      <div class="op-split">
-        <div class="op-qa reveal">
-          <p class="eyebrow">Scoreboard</p>
-          <h2>コートのタブレットスコアボードは、何をするものですか？</h2>
-          <p>Supportsスコアボードは、コートに置いたタブレットで審判がスコアを入力するアプリです。入力したスコアは、運営席の対戦表と選手のアプリの対戦表にすぐ反映されます。第46回 道峰区庁長杯バドミントン大会では、987試合のうち965試合をコートのタブレットで入力しました。</p>
-        </div>
-        <figure class="op-shot reveal"><img src="../assets/tournament/bus_desk2.jpg" width="1000" height="750" alt="大会本部のテーブルに置かれた、コート別のタブレットスコアボードと運営用ノートPC（画面の内容は非表示）" loading="lazy" data-shot="scoreboard"><figcaption>ソウルバス バドミントン大会 · コート別のタブレットスコアボード</figcaption></figure>
-      </div>
-      <div class="op-cards op-gap-top reveal">
-        <article class="op-card">
-          <div class="op-card__body">
-            <span class="op-card__num">01</span>
-            <h3>スコア入力</h3>
-            <p>コートのタブレットで試合のスコアを入力します。入力したスコアは、すぐにアプリに表示されます。</p>
-          </div>
-        </article>
-        <article class="op-card">
-          <div class="op-card__body">
-            <span class="op-card__num">02</span>
-            <h3>運営席への通知</h3>
-            <p>「選手未出場」「シャトル要請」「呼び出し」をタブレットで押すと、運営席に通知が届きます。送信後は、画面中央に「運営席に通知を送りました」という確認ウィンドウが表示されます。</p>
-          </div>
-        </article>
-        <article class="op-card">
-          <div class="op-card__body">
-            <span class="op-card__num">03</span>
-            <h3>不戦敗・棄権の処理</h3>
-            <p>タブレットで不戦敗と棄権を処理します。処理の結果は運営席の画面に反映されます。</p>
-          </div>
-        </article>
-      </div>
-      <ul class="op-notes">
-        <li>通知の送信中は、シャトル要請・呼び出し・棄権のボタンがロックされます。</li>
-        <li>未出場とシャトル要請の通知は、AI場内アナウンスにつながります。<a href="features/announce.html">AI場内アナウンス →</a></li>
-      </ul>
-      <div class="op-linkrow">
-        <span>大会を開催する予定ですか？</span>
-        <a class="btn btn--violet" href="operators.html">大会運営について詳しく見る</a>
-        <a class="btn btn--ghost" href="mailto:tjvhcm@gmail.com?subject=%5B%E3%81%8A%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%5D%20Supports%20%E5%A4%A7%E4%BC%9A%E9%81%8B%E5%96%B6&amp;body=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%82Supports%E3%81%AE%E5%A4%A7%E4%BC%9A%E9%81%8B%E5%96%B6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%81%E3%81%8A%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E3%82%92%E3%81%8A%E9%A1%98%E3%81%84%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%0A%0A1.%20%E5%A4%A7%E4%BC%9A%E5%90%8D%EF%BC%9A%0A2.%20%E7%A8%AE%E7%9B%AE%EF%BC%9A%0A3.%20%E9%96%8B%E5%82%AC%E4%BA%88%E5%AE%9A%E6%97%A5%E6%99%82%E3%83%BB%E4%BC%9A%E5%A0%B4%EF%BC%9A%0A4.%20%E5%8F%82%E5%8A%A0%E4%BA%88%E5%AE%9A%E3%83%81%E3%83%BC%E3%83%A0%E6%95%B0%EF%BC%9A%0A5.%20%E5%BF%85%E8%A6%81%E3%81%AA%E6%A5%AD%E5%8B%99%EF%BC%88%E8%A9%B2%E5%BD%93%E3%81%99%E3%82%8B%E3%82%82%E3%81%AE%E3%82%92%E6%AE%8B%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%EF%BC%89%EF%BC%9A%0A%20-%20%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%0A%20-%20%E5%8F%82%E5%8A%A0%E5%8F%97%E4%BB%98%0A%20-%20%E5%AF%BE%E6%88%A6%E8%A1%A8%0A%20-%20%E3%82%B3%E3%83%BC%E3%83%88%E3%81%AE%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E3%82%B9%E3%82%B3%E3%82%A2%E3%83%9C%E3%83%BC%E3%83%89%0A%20-%20AI%E5%A0%B4%E5%86%85%E3%82%A2%E3%83%8A%E3%82%A6%E3%83%B3%E3%82%B9%0A%20-%20%E3%82%A2%E3%83%97%E3%83%AALIVE%0A6.%20%E3%81%94%E6%8B%85%E5%BD%93%E8%80%85%E3%81%AE%E3%81%8A%E5%90%8D%E5%89%8D%E3%83%BB%E9%80%A3%E7%B5%A1%E5%85%88%EF%BC%9A%0A7.%20%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%9A%0A" data-quote-open>お見積もりのお問い合わせ</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 외부 대회 운영 실적 — 서울 버스 배드민턴 대회 (2026.10.09) -->
-  <section class="section" id="event-bus">
-    <div class="container">
-      <div class="sec-head reveal">
-        <p class="eyebrow">Tournament Operations</p>
-        <h2>ほかの団体の大会も、<br>Supportsが運営します</h2>
-        <p>2026年10月9日、ソウルバス バドミントン大会の対戦表作成と試合運営をSupportsが担当しました。参加者名簿から対戦・試合時間・コートを自動で割り当て、10面のコートのタブレットスコアボードで入力したスコアが、アプリの対戦表にすぐ反映されました。<strong>126試合すべてを当日に完了。</strong></p>
-      </div>
-      <div class="event-stats reveal">
-        <div class="event-stat"><b>80</b><span>参加チーム</span></div>
-        <div class="event-stat"><b>126</b><span>試合</span></div>
-        <div class="event-stat"><b>10</b><span>コート</span></div>
-        <div class="event-stat"><b>10台</b><span>タブレットスコアボード</span></div>
-      </div>
-      <div class="photo-mosaic reveal">
-        <figure class="wide"><img src="../assets/tournament/bus_desk1.jpg" width="1200" height="615" alt="ソウルバス バドミントン大会の本部運営デスク — モニターとノートPCに表示したSupportsの対戦管理画面（画面の内容は非表示）" loading="lazy"><figcaption>大会本部 · 対戦管理</figcaption></figure>
-        <figure><img src="../assets/tournament/bus_desk2.jpg" width="1000" height="750" alt="大会本部のテーブルに置かれた、コート別のタブレットスコアボードと運営用ノートPC（画面の内容は非表示）" loading="lazy"><figcaption>コート別のタブレットスコアボード</figcaption></figure>
-        <figure><img src="../assets/tournament/bus_award1.jpg" width="1000" height="750" alt="ソウルバス バドミントン大会の優勝表彰 — Supportsのフォトウォールの前で、優勝ボードと副賞を持つ2人の参加者（顔はモザイク処理）" loading="lazy"><figcaption>🏆 ソウルバス大会 · 優勝</figcaption></figure>
-        <figure><img src="../assets/tournament/bus_award2.jpg" width="1000" height="750" alt="ソウルバス バドミントン大会の優勝表彰 — Supportsのフォトウォール前の優勝チーム（顔はモザイク処理）" loading="lazy"><figcaption>🏆 ソウルバス大会 · 優勝</figcaption></figure>
-        <figure><img src="../assets/tournament/bus_award3.jpg" width="1000" height="750" alt="ソウルバス バドミントン大会の優勝表彰 — 優勝ボードと副賞を持つ参加者たち（顔はモザイク処理）" loading="lazy"><figcaption>🏆 ソウルバス大会 · 優勝</figcaption></figure>
-      </div>
-      <p class="photo-note" style="color:var(--text-2)">ソウルバス バドミントン大会（2026年10月9日）の会場 · 参加者の顔と名前・所属、運営画面は個人情報保護のため隠しています · 写真の掲載停止のご依頼：<a href="mailto:tjvhcm@gmail.com" style="text-decoration:underline">tjvhcm@gmail.com</a></p>
     </div>
   </section>
 
@@ -487,40 +580,15 @@
     </div>
   </section>
 
-  <section class="section section--raise" id="event">
-    <div class="container">
-      <div class="sec-head reveal">
-        <p class="eyebrow">Real Tournament</p>
-        <h2>対戦表を作るだけではありません。<br>大会を自ら開催します</h2>
-        <p>第2回 Supports杯 全国バドミントン大会（2026年9月5日、抱川 加山体育センター）を実際に開催しました。体育館の手配、級別のリーグ、リアルタイムスコアボード、優勝・準優勝の表彰まで — すべての過程をSupportsが運営します。</p>
-      </div>
-      <div class="event-hero reveal">
-        <img src="../assets/tournament/court2.jpg" alt="第2回 Supports杯バドミントン大会の試合会場 — 複数コートでの運営" loading="lazy">
-        <div class="event-hero__overlay">
-          <span class="event-hero__badge"><b>●</b> 第2回 Supports杯 全国バドミントン大会</span>
-          <h3>リアルタイムスコアボードで運営する、本物の大会</h3>
-          <p>アプリで作成した対戦表が、会場のタブレットスコアボードとリアルタイムで連動します。</p>
-        </div>
-      </div>
-      <div class="award-grid reveal">
-        <figure><img src="../assets/tournament/award5.jpg" alt="Supports杯の優勝表彰" loading="lazy"><figcaption>🏆 優勝</figcaption></figure>
-        <figure><img src="../assets/tournament/award6.jpg" alt="Supports杯の準優勝表彰" loading="lazy"><figcaption>🥈 準優勝</figcaption></figure>
-        <figure><img src="../assets/tournament/award2.jpg" alt="Supports杯の準優勝表彰" loading="lazy"><figcaption>🥈 準優勝</figcaption></figure>
-        <figure><img src="../assets/tournament/award4.jpg" alt="Supports杯の参加賞 — 全敗・予選敗退賞" loading="lazy"><figcaption>😎 全敗・予選敗退賞</figcaption></figure>
-      </div>
-      <p class="photo-note">第2回 Supports杯の実際の会場 · 参加者の顔は非公開処理</p>
-    </div>
-  </section>
-
   <!-- 유튜브 대회 영상 -->
   <section class="section" id="videos">
     <div class="container">
       <div class="sec-head reveal">
         <p class="eyebrow">Match Highlights</p>
         <h2>決定的なラリーを、もう一度</h2>
-        <p>スマッシュが決まる瞬間、デュースの緊張、表彰台の歓声 — Supportsの大会のすべての場面を動画で。</p>
+        <p>SupportsのYouTubeに公開した大会の試合動画です。</p>
       </div>
-      <div class="video-grid video-grid--all reveal" data-videos="20">
+      <div class="video-grid video-grid--all reveal" data-videos="6">
         <div class="video-empty">大会の動画を読み込んでいます…</div>
       </div>
       <div class="video-more reveal">

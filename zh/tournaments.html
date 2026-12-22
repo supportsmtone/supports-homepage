@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>羽毛球比赛报名·赛程·对阵表 — 大众赛事 | Supports</title>
-  <meta name="description" content="第2届道峰区女性·青年会羽毛球赛（12月19日至20日，多乐院室内羽毛球馆）中，542支队伍打完全部778场比赛。对阵表和实时比分请在Supports应用查看。运营案例：第46届道峰区区长杯，663队·987场比赛。">
+  <meta name="description" content="对阵表、场地平板记分板、LIVE实时比分、获奖结果、获奖证书。Supports运营的赛事：第2届Supports杯、首尔公交赛、第46届道峰区区长杯（663队·987场）、第2届道峰区女性·青年会（542队·778场）。">
   <meta name="robots" content="index,follow">
   <meta property="og:title" content="羽毛球比赛报名·赛程·对阵表 — 大众赛事 | Supports">
-  <meta property="og:description" content="第2届道峰区女性·青年会羽毛球赛（12月19日至20日，多乐院室内羽毛球馆）中，542支队伍打完全部778场比赛。对阵表和实时比分请在Supports应用查看。运营案例：第46届道峰区区长杯，663队·987场比赛。">
+  <meta property="og:description" content="对阵表、场地平板记分板、LIVE实时比分、获奖结果、获奖证书。Supports运营的赛事：第2届Supports杯、首尔公交赛、第46届道峰区区长杯（663队·987场）、第2届道峰区女性·青年会（542队·778场）。">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://supportsmt.com/assets/tournament/t002_result_og.jpg">
   <meta property="og:image:width" content="1200">
@@ -27,10 +27,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/tokens.css?v=20261221a">
-  <link rel="stylesheet" href="../css/base.css?v=20261221a">
-  <link rel="stylesheet" href="../css/layout.css?v=20261221a">
-  <link rel="stylesheet" href="../css/components.css?v=20261221a">
+  <link rel="stylesheet" href="../css/tokens.css?v=20261222a">
+  <link rel="stylesheet" href="../css/base.css?v=20261222a">
+  <link rel="stylesheet" href="../css/layout.css?v=20261222a">
+  <link rel="stylesheet" href="../css/components.css?v=20261222a">
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
   {
@@ -153,15 +153,21 @@
     <div class="orbs" aria-hidden="true"><div class="orb orb--violet"></div><div class="orb orb--cyan"></div></div>
     <div class="container page-hero__grid">
       <div>
-        <p class="eyebrow">TAB 04 · 赛事</p>
-        <h1>从报名参赛到决赛，<br>赛事的一切都在应用里</h1>
+        <p class="eyebrow">赛事</p>
+        <h1>从对阵到证书，<br>赛事尽在一处</h1>
         <p class="page-hero__lead">
-          到处找纸质对阵表的日子结束了。竞赛规程·参赛者·对阵表·赛程表·获奖结果，五个标签页，羽毛球比赛尽在掌握。
+          对阵、记分板、LIVE实时比分、获奖结果、证书。这里汇集了Supports在实际赛事中使用的五项功能，以及用这些功能运营过的赛事。
         </p>
         <div class="page-hero__chips">
-          <span class="chip">详情 <b>5</b> 个标签页</span>
-          <span class="chip">级别 <b>A–E</b> 筛选</span>
-          <span class="chip">实时比分</span>
+          <a class="chip" href="#f-bracket">对阵</a>
+          <a class="chip" href="#f-scoreboard">记分板</a>
+          <a class="chip" href="#f-live">LIVE</a>
+          <a class="chip" href="#f-awards">获奖结果</a>
+          <a class="chip" href="#f-cert">证书</a>
+        </div>
+        <div class="op-linkrow">
+          <a class="btn btn--violet" href="#references">查看运营过的赛事</a>
+          <a class="btn btn--ghost" href="operators.html">委托赛事运营</a>
         </div>
       </div>
       <div class="split__media">
@@ -170,13 +176,267 @@
     </div>
   </section>
 
-  <!-- 대회 결과 — 제2회 도봉구 여성·청년회 배드민턴대회 (2026.12.19~20 종료, 2026-12-21 결과 반영) -->
-  <section class="section" id="dobong-women-youth" aria-labelledby="wy-title">
+  <!-- 메인 기능 5개 (2026-12-22 재구성: 기능 → 운영한 대회 순) -->
+  <section class="section" id="features">
     <div class="container">
       <div class="sec-head reveal">
-        <p class="eyebrow">Result · 2026.12.19–20</p>
+        <p class="eyebrow">Features</p>
+        <h2>赛事中使用的五项功能</h2>
+        <p>按赛事进行的顺序排列：编排对阵，在场地录入比分，在应用里查看，最后以结果和证书收尾。</p>
+      </div>
+      <div class="feat-cards reveal">
+        <article class="op-card" id="f-bracket">
+          <div class="op-card__body">
+            <span class="op-card__num">01 · 对阵</span>
+            <h3>对阵表</h3>
+            <p>按项目生成小组赛和淘汰赛对阵，并分配比赛时间和场地。选手可在应用的对阵表和赛程表里找到自己的比赛。</p>
+            <a class="op-card__go" href="features/bracket.html">对阵表详情</a>
+          </div>
+        </article>
+        <article class="op-card" id="f-scoreboard">
+          <div class="op-card__body">
+            <span class="op-card__num">02 · 记分板</span>
+            <h3>场地平板记分板</h3>
+            <p>裁判在场地平板上录入比分。选手未到场和申请用球，也可以点按钮通知运营台。</p>
+            <a class="op-card__go" href="#scoreboard">记分板详情</a>
+          </div>
+        </article>
+        <article class="op-card" id="f-live">
+          <div class="op-card__body">
+            <span class="op-card__num">03 · LIVE</span>
+            <h3>LIVE实时比分</h3>
+            <p>录入的比分会即时显示在应用的对阵表里。比赛当天，自己的赛程和同俱乐部好友的比赛都能在同一界面查看。</p>
+          </div>
+        </article>
+        <article class="op-card" id="f-awards">
+          <div class="op-card__body">
+            <span class="op-card__num">04 · 获奖结果</span>
+            <h3>各项目获奖结果</h3>
+            <p>结果确认后，各项目的获奖队伍会显示在应用的“获奖结果”标签页。</p>
+          </div>
+        </article>
+        <article class="op-card" id="f-cert">
+          <div class="op-card__body">
+            <span class="op-card__num">05 · 证书</span>
+            <h3>获奖证书</h3>
+            <p>在获奖结果中点击已确认的队伍，即可打开获奖证书。可通过KakaoTalk·短信·链接分享，也可以在“我的”的参赛记录里再次查看。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 코트 태블릿 점수 입력 (2026-12-01 추가, 2026-12-22 실시간 점수 흐름과 합침) -->
+  <section class="section section--raise" id="scoreboard">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Scoreboard · Live Score</p>
+        <h2>场地平板记分板能做什么？</h2>
+        <p>Supports记分板是一款供裁判在场边平板上录入比分的应用。录入的比分会即时同步到运营台的对阵表和选手应用里的对阵表。</p>
+      </div>
+      <div class="flow reveal">
+        <div class="flow__node"><h3>平板记分板</h3><p>各场地裁判录入比分</p></div>
+        <div class="flow__arrow" aria-hidden="true">→</div>
+        <div class="flow__node"><h3>实时同步</h3><p>比赛数据即时更新</p></div>
+        <div class="flow__arrow" aria-hidden="true">→</div>
+        <div class="flow__node"><h3>我的应用对阵表</h3><p>比分·胜负实时显示</p></div>
+      </div>
+      <div class="op-cards op-gap-top reveal">
+        <article class="op-card">
+          <div class="op-card__body">
+            <span class="op-card__num">01</span>
+            <h3>录入比分</h3>
+            <p>在场地平板上录入比赛比分，录入的比分马上就能在应用里看到。</p>
+          </div>
+        </article>
+        <article class="op-card">
+          <div class="op-card__body">
+            <span class="op-card__num">02</span>
+            <h3>运营台通知</h3>
+            <p>在平板上点击“选手未到场”“申请用球”“呼叫”，通知就会发送到运营台。发送后，屏幕中央会弹出“已通知运营台”的确认窗口。</p>
+          </div>
+        </article>
+        <article class="op-card">
+          <div class="op-card__body">
+            <span class="op-card__num">03</span>
+            <h3>判负·弃权处理</h3>
+            <p>在平板上处理判负和弃权，处理结果会同步到运营台画面。</p>
+          </div>
+        </article>
+      </div>
+      <ul class="op-notes">
+        <li>通知发送期间，申请用球·呼叫·弃权按钮会被锁定。</li>
+        <li>未到场和申请用球通知会接着转为AI场内广播。<a href="features/announce.html">AI场内广播 →</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 참가자 흐름 (2026-12-22: 기존 신청·D-day 설명을 한 줄 흐름으로 줄임) -->
+  <section class="section" id="players">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">For Players</p>
+        <h2>参赛者这样使用应用</h2>
+      </div>
+      <ol class="ops-steps ops-steps--4 reveal" aria-label="参赛者在应用中使用赛事功能的步骤">
+        <li><h3>查看规程</h3><p>在赛事详情里查看竞赛规程·地点·报名日期。</p></li>
+        <li><h3>报名参赛</h3><p>点击“报名”按钮即可报名。相同条件的重复报名会被自动拦截。</p></li>
+        <li><h3>首页倒计时</h3><p>已报名的赛事会连同倒计时（D-day）一起显示在首页顶部的LIVE横幅上。</p></li>
+        <li><h3>查找自己的比赛</h3><p>在赛程表里按队名·选手姓名搜索，并按场地筛选。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 운영한 대회 목록 (2026-12-22 추가: 대회별로 구분) -->
+  <section class="section section--raise" id="references">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">References</p>
+        <h2>Supports运营过的赛事</h2>
+        <p>每项赛事的规模和Supports承担的工作各不相同。点击卡片即可查看各赛事的记录。</p>
+      </div>
+      <div class="ref-cards reveal">
+        <a class="ref-card" href="#event">
+          <img src="../assets/tournament/award5.jpg" width="750" height="1000" alt="第2届Supports杯全国羽毛球赛冠军颁奖（人脸已模糊处理）" loading="lazy" style="object-position: center 55%;">
+          <div class="ref-card__body">
+            <span class="ref-card__num">01</span>
+            <h3>第2届Supports杯全国羽毛球赛</h3>
+            <p class="ref-card__meta">2026年9月5日 · 抱川加山体育中心</p>
+            <p class="ref-card__stat">Supports主办·运营</p>
+            <p>Supports亲自举办的赛事</p>
+          </div>
+        </a>
+        <a class="ref-card" href="#event-bus">
+          <img src="../assets/tournament/bus_desk1.jpg" width="1200" height="615" alt="首尔公交羽毛球赛的赛事本部运营台（画面内容已遮挡）" loading="lazy">
+          <div class="ref-card__body">
+            <span class="ref-card__num">02</span>
+            <h3>首尔公交羽毛球赛</h3>
+            <p class="ref-card__meta">2026.10.09</p>
+            <p class="ref-card__stat">80队 · 126场比赛 · 10片场地</p>
+            <p>负责对阵编排和比赛运营的赛事</p>
+          </div>
+        </a>
+        <a class="ref-card" href="#dobong">
+          <img src="../assets/tournament/dobong46_court.jpg" width="1080" height="880" alt="第46届道峰区区长杯羽毛球赛横幅与场地（人脸已模糊处理）" loading="lazy" style="object-position: center 38%;">
+          <div class="ref-card__body">
+            <span class="ref-card__num">03</span>
+            <h3>第46届道峰区区长杯羽毛球赛</h3>
+            <p class="ref-card__meta">2026年10月24日–25日 · 多乐院室内羽毛球馆</p>
+            <p class="ref-card__stat">663队 · 987场比赛 · 82个项目</p>
+            <p>从海报到应用对阵表全程支持的赛事</p>
+          </div>
+        </a>
+        <a class="ref-card" href="#dobong-women-youth">
+          <img src="../assets/tournament/t002_court_sat.jpg" width="1200" height="900" alt="第2届道峰区女性·青年会羽毛球赛横幅与场地（人脸已模糊处理）" loading="lazy">
+          <div class="ref-card__body">
+            <span class="ref-card__num">04 <em>最新</em></span>
+            <h3>第2届道峰区女性·青年会羽毛球赛</h3>
+            <p class="ref-card__meta">2026年12月19日至20日 · 多乐院室内羽毛球馆</p>
+            <p class="ref-card__stat">542队 · 778场比赛 · 62个项目</p>
+            <p>用AI语音广播284次未到场呼叫的赛事</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 레퍼런스 01 — 제2회 써포츠배 전국 배드민턴 대회 (2026.09.05) -->
+  <section class="section ref-sec" id="event">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Reference 01 · 2026.09.05</p>
+        <h2>第2届Supports杯全国羽毛球赛</h2>
+        <p>2026年9月5日，Supports在抱川加山体育中心亲自举办的赛事。从租借体育馆、按级别分组的小组赛、实时记分板，到冠亚军颁奖，全程由Supports运营。</p>
+      </div>
+      <div class="event-hero reveal">
+        <img src="../assets/tournament/court2.jpg" alt="第2届Supports杯羽毛球赛比赛现场——多片场地同时运行" loading="lazy">
+        <div class="event-hero__overlay">
+          <span class="event-hero__badge"><b>●</b> 第2届Supports杯全国羽毛球赛</span>
+          <h3>用实时记分板运营的真正赛事</h3>
+          <p>应用中生成的对阵与现场平板记分板实时联动。</p>
+        </div>
+      </div>
+      <div class="award-grid reveal">
+        <figure><img src="../assets/tournament/award5.jpg" alt="Supports杯冠军颁奖" loading="lazy"><figcaption>🏆 冠军</figcaption></figure>
+        <figure><img src="../assets/tournament/award6.jpg" alt="Supports杯亚军颁奖" loading="lazy"><figcaption>🥈 亚军</figcaption></figure>
+        <figure><img src="../assets/tournament/award2.jpg" alt="Supports杯亚军颁奖" loading="lazy"><figcaption>🥈 亚军</figcaption></figure>
+        <figure><img src="../assets/tournament/award4.jpg" alt="Supports杯参与奖——全败·小组出局奖" loading="lazy"><figcaption>😎 全败·小组出局奖</figcaption></figure>
+      </div>
+      <p class="photo-note" style="color:var(--text-2)">第2届Supports杯全国羽毛球赛（2026年9月5日）现场 · 参赛者面部和姓名已模糊处理 · 如需停止展示照片，请联系：<a href="mailto:tjvhcm@gmail.com" style="text-decoration:underline">tjvhcm@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- 레퍼런스 02 — 서울 버스 배드민턴 대회 (2026.10.09) -->
+  <section class="section section--raise ref-sec" id="event-bus">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Reference 02 · 2026.10.09</p>
+        <h2>首尔公交羽毛球赛</h2>
+        <p>2026年10月9日举行的这项赛事，由Supports负责对阵编排和比赛运营。根据参赛名单自动分配对阵·比赛时间·场地，10片场地的平板记分板上录入的比分即时同步到应用对阵表。<strong>126场比赛当天全部完成。</strong></p>
+      </div>
+      <div class="event-stats reveal">
+        <div class="event-stat"><b>80</b><span>参赛队伍</span></div>
+        <div class="event-stat"><b>126</b><span>比赛场次</span></div>
+        <div class="event-stat"><b>10</b><span>场地</span></div>
+      </div>
+      <div class="photo-mosaic reveal">
+        <figure class="wide"><img src="../assets/tournament/bus_desk1.jpg" width="1200" height="615" alt="首尔公交羽毛球赛的赛事本部运营台——显示器和笔记本电脑上的Supports对阵管理界面（画面内容已遮挡）" loading="lazy"><figcaption>赛事本部 · 对阵管理</figcaption></figure>
+        <figure><img src="../assets/tournament/bus_desk2.jpg" width="1000" height="750" alt="赛事本部桌上按场地摆放的平板记分板和运营用笔记本电脑（画面内容已遮挡）" loading="lazy"><figcaption>各场地的平板记分板</figcaption></figure>
+        <figure><img src="../assets/tournament/bus_award1.jpg" width="1000" height="750" alt="首尔公交羽毛球赛冠军颁奖——在Supports背景墙前手持冠军牌和奖品的两名参赛者（人脸已打码）" loading="lazy"><figcaption>🏆 首尔公交赛 · 冠军</figcaption></figure>
+        <figure><img src="../assets/tournament/bus_award2.jpg" width="1000" height="750" alt="首尔公交羽毛球赛冠军颁奖——Supports背景墙前的冠军队伍（人脸已打码）" loading="lazy"><figcaption>🏆 首尔公交赛 · 冠军</figcaption></figure>
+        <figure><img src="../assets/tournament/bus_award3.jpg" width="1000" height="750" alt="首尔公交羽毛球赛冠军颁奖——手持冠军牌和奖品的参赛者们（人脸已打码）" loading="lazy"><figcaption>🏆 首尔公交赛 · 冠军</figcaption></figure>
+      </div>
+      <p class="photo-note" style="color:var(--text-2)">首尔公交羽毛球赛（2026年10月9日）现场 · 为保护个人信息，参赛者的面部、姓名·所属单位以及运营画面均已遮挡 · 如需停止展示照片，请联系：<a href="mailto:tjvhcm@gmail.com" style="text-decoration:underline">tjvhcm@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- 레퍼런스 03 — 제46회 도봉구청장기 배드민턴대회 (2026.10.24~25, 2026-10-27 추가) -->
+  <section class="section ref-sec" id="dobong">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Reference 03 · 2026.10.24–25</p>
+        <h2>第46届道峰区区长杯羽毛球赛</h2>
+        <p>2026年10月24日（周六）至25日（周日）两天，在多乐院室内羽毛球馆举行的这项赛事，由Supports提供运营支持。从海报、参赛报名到对阵编排、场地平板计分、应用实时对阵表，一条流程贯穿到底。<strong>663支队伍参赛，987场比赛全部完成。</strong></p>
+      </div>
+      <div class="event-stats reveal">
+        <div class="event-stat"><b>663</b><span>参赛队伍</span></div>
+        <div class="event-stat"><b>987</b><span>比赛 · 全部完成</span></div>
+        <div class="event-stat"><b>13</b><span>场地 · 两天</span></div>
+        <div class="event-stat"><b>82</b><span>项目（按年龄·级别划分）</span></div>
+        <div class="event-stat event-stat--wide"><b>965</b><span>比赛在场地平板上录入比分</span></div>
+      </div>
+      <ol class="ops-steps reveal" aria-label="Supports负责的运营环节">
+        <li><h3>海报制作</h3><p>制作了宣传赛事的海报。</p></li>
+        <li><h3>参赛报名</h3><p>准备了按俱乐部报名的表格。</p></li>
+        <li><h3>对阵·场地分配</h3><p>排好了82个项目的对阵以及比赛时间·场地。</p></li>
+        <li><h3>场地平板计分</h3><p>13片场地上，裁判即时录入比分。</p></li>
+        <li><h3>应用实时对阵表</h3><p>比分同步显示在主席台画面和Supports应用上。</p></li>
+      </ol>
+      <div class="event-hero reveal">
+        <img src="../assets/tournament/dobong46_court.jpg" width="1080" height="880" alt="第46届道峰区区长杯羽毛球赛横幅与多乐院室内羽毛球馆的场地（人脸已模糊处理）" loading="lazy" style="object-position: center 38%;">
+        <div class="event-hero__overlay">
+          <span class="event-hero__badge"><b>●</b> 第46届道峰区区长杯羽毛球赛</span>
+          <h3>2026年10月24日–25日 · 多乐院室内羽毛球馆</h3>
+          <p>13片场地，两天，987场比赛。场地上录入的比分即时同步到应用对阵表。</p>
+        </div>
+      </div>
+      <div class="photo-mosaic reveal">
+        <figure class="wide"><img src="../assets/tournament/dobong46_opening.jpg" width="1080" height="620" alt="开幕式——在赛事横幅下的体育馆地板上集合的参赛者（所有人均已模糊处理）" loading="lazy"><figcaption>开幕式</figcaption></figure>
+        <figure class="contain"><img src="../assets/tournament/dobong46_poster.jpg" width="1080" height="1350" alt="Supports制作的第46届道峰区区长杯羽毛球赛海报——10月24日至25日，多乐院室内羽毛球馆（海报人物为AI生成图片，联系人信息已遮挡）" loading="lazy"><figcaption>Supports制作的赛事海报</figcaption></figure>
+        <figure><img src="../assets/tournament/dobong46_match.jpg" width="1080" height="600" alt="在场外观看比赛的参赛者背影和正在比赛的场地（人脸已模糊处理）" loading="lazy"><figcaption>13片场地同时开赛</figcaption></figure>
+        <figure class="wide"><img src="../assets/tournament/dobong46_award.jpg" width="1080" height="596" alt="颁奖仪式——赛事横幅下的获奖队伍（人脸已模糊处理，奖金字样已遮挡）" loading="lazy"><figcaption>82个项目颁奖</figcaption></figure>
+      </div>
+      <p class="photo-note" style="color:var(--text-2)">主办 道峰区体育会 · 承办 道峰区羽毛球协会 · Supports提供赛事运营支持 · 照片中的人脸已模糊处理，奖金字样和联系人信息已遮挡 · 如需停止展示照片，请联系：<a href="mailto:tjvhcm@gmail.com" style="text-decoration:underline">tjvhcm@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- 레퍼런스 04 — 제2회 도봉구 여성·청년회 배드민턴대회 (2026.12.19~20 종료, 2026-12-21 결과 반영) -->
+  <section class="section section--raise ref-sec" id="dobong-women-youth" aria-labelledby="wy-title">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Reference 04 · 2026.12.19–20</p>
         <span class="open-flag"><b>●</b> 赛事已结束 · 778场比赛全部完成</span>
-        <h2 id="wy-title">两天778场比赛，<br>女性·青年会羽毛球赛全部打完</h2>
+        <h2 id="wy-title">第2届道峰区女性·青年会羽毛球赛</h2>
         <p>第2届道峰区女性·青年会羽毛球赛于2026年12月19日（周六）至20日（周日）在多乐院室内羽毛球馆举行。542支队伍在62个项目中打完了全部778场比赛。<strong>Supports通过对阵编排、场地平板录分、AI场内广播和应用实时对阵表，为赛事运营提供了支持。</strong></p>
       </div>
       <div class="event-stats reveal">
@@ -257,7 +517,14 @@
           </div>
         </div>
       </details>
+      <p class="op-linkrow">更多 → <a class="op-inline-link" href="../blog/dobong-women-youth-result.html" hreflang="ko" title="此页面仅提供韩语版本">阅读运营回顾<span class="ko-only">（韩语）</span></a> · <a class="op-inline-link" href="https://www.instagram.com/supportsmt_official/p/DhO7KRcGT6e/" target="_blank" rel="noopener">Instagram照片</a> · <a class="op-inline-link" href="https://www.instagram.com/supportsmt_official/reel/DhO7UJXvahQ/" target="_blank" rel="noopener">未到场广播视频（Reels）</a> · <a class="op-inline-link" href="https://play-supportsmt-com.web.app/tournament/T-20261219-002" target="_blank" rel="noopener">在Supports应用中查看赛事</a></p>
+      <p class="photo-note" style="color:var(--text-2)">Reels中的广播声音，是用同一语音代入化名重现的。</p>
+    </div>
+  </section>
 
+  <!-- 주최자 문의 (2026-12-22: 대회별로 흩어져 있던 문의 상자를 한 곳으로) -->
+  <section class="section" id="inquiry">
+    <div class="container">
       <div class="case-cta reveal">
         <div>
           <h3>感谢各位的参与。下一场赛事，也和Supports一起筹备吧</h3>
@@ -265,183 +532,9 @@
         </div>
         <div class="case__actions">
           <a class="btn btn--violet" href="mailto:tjvhcm@gmail.com?subject=%E3%80%90%E5%92%A8%E8%AF%A2%E6%8A%A5%E4%BB%B7%E3%80%91Supports%E8%B5%9B%E4%BA%8B%E8%BF%90%E8%90%A5&amp;body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2Supports%E8%B5%9B%E4%BA%8B%E8%BF%90%E8%90%A5%E7%9A%84%E6%8A%A5%E4%BB%B7%E3%80%82%0A%0A1.%20%E8%B5%9B%E4%BA%8B%E5%90%8D%E7%A7%B0%EF%BC%9A%0A2.%20%E9%A1%B9%E7%9B%AE%EF%BC%9A%0A3.%20%E9%A2%84%E5%AE%9A%E6%97%A5%E6%9C%9F%C2%B7%E5%9C%B0%E7%82%B9%EF%BC%9A%0A4.%20%E9%A2%84%E8%AE%A1%E5%8F%82%E8%B5%9B%E9%98%9F%E6%95%B0%EF%BC%9A%0A5.%20%E6%89%80%E9%9C%80%E6%9C%8D%E5%8A%A1%EF%BC%88%E8%AF%B7%E4%BF%9D%E7%95%99%E9%80%82%E7%94%A8%E9%A1%B9%EF%BC%89%EF%BC%9A%0A%20-%20%E6%B5%B7%E6%8A%A5%0A%20-%20%E5%8F%82%E8%B5%9B%E6%8A%A5%E5%90%8D%0A%20-%20%E5%AF%B9%E9%98%B5%E8%A1%A8%0A%20-%20%E5%9C%BA%E5%9C%B0%E5%B9%B3%E6%9D%BF%E8%AE%B0%E5%88%86%E6%9D%BF%0A%20-%20AI%E5%9C%BA%E5%86%85%E5%B9%BF%E6%92%AD%0A%20-%20%E5%BA%94%E7%94%A8%20LIVE%0A6.%20%E8%81%94%E7%B3%BB%E4%BA%BA%E5%A7%93%E5%90%8D%C2%B7%E8%81%94%E7%B3%BB%E6%96%B9%E5%BC%8F%EF%BC%9A%0A7.%20%E5%85%B6%E4%BB%96%EF%BC%9A%0A" data-quote-open>咨询报价</a>
-          <a class="btn btn--ghost" href="../blog/dobong-women-youth-result.html" hreflang="ko" title="此页面仅提供韩语版本">阅读运营回顾<span class="ko-only">（韩语）</span></a>
+          <a class="btn btn--ghost" href="operators.html">了解赛事运营</a>
         </div>
       </div>
-      <p class="op-linkrow">赛事对阵表和结果请在应用查看 → <a class="op-inline-link" href="https://play-supportsmt-com.web.app/tournament/T-20261219-002" target="_blank" rel="noopener">在Supports应用中查看赛事</a> · 如果您是想委托赛事的主办方 → <a class="op-inline-link" href="operators.html">羽毛球赛事运营代办介绍</a></p>
-    </div>
-  </section>
-
-  <section class="section section--raise">
-    <div class="container">
-      <div class="split reveal">
-        <div class="split__body">
-          <h3>从查看规程到报名，3分钟</h3>
-          <p>赛事详情里整理好了竞赛规程、地点、报名日期和报名费，点“报名”按钮即可直接报名。报名情况和分组也在同一界面查看。</p>
-          <ul class="split__points">
-            <li>竞赛规程·参赛者信息·对阵表·赛程表·获奖结果 5个标签页</li>
-            <li>从报名到申请退款，都在应用里完成</li>
-            <li>相同条件的重复报名会被自动拦截</li>
-          </ul>
-        </div>
-        <div class="split__media">
-          <div class="phone phone--sm"><img src="../assets/app2/tournament_detail.png" alt="赛事详情——竞赛规程·5个标签页·报名" loading="lazy"></div>
-        </div>
-      </div>
-
-      <div class="split split--flip reveal">
-        <div class="split__body">
-          <h3>我的赛事，首页倒计时提醒</h3>
-          <p>已报名的赛事会连同倒计时（D-day）一起显示在首页顶部的LIVE横幅上。比赛当天，在赛程表里按队名·场地马上找到自己的比赛。</p>
-          <ul class="split__points">
-            <li>首页LIVE横幅——我的赛事D-day倒计时</li>
-            <li>赛程表支持按队名·选手搜索、按场地筛选</li>
-            <li>显示每场比赛的时间·场地·组别信息</li>
-          </ul>
-        </div>
-        <div class="split__media">
-          <div class="phone phone--sm"><img src="../assets/app2/home.png" alt="首页LIVE横幅——我的赛事D-day提醒" loading="lazy"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="sec-head reveal">
-        <p class="eyebrow">Live Score</p>
-        <h2>裁判一录入，<br>我的手机上马上就能看到</h2>
-        <p>场边的平板记分板与应用读取同一份数据。从生成对阵表到分配场地·时间，都由运营系统自动处理。</p>
-      </div>
-      <div class="flow reveal">
-        <div class="flow__node"><h3>平板记分板</h3><p>各场地裁判录入比分</p></div>
-        <div class="flow__arrow" aria-hidden="true">→</div>
-        <div class="flow__node"><h3>实时同步</h3><p>比赛数据即时更新</p></div>
-        <div class="flow__arrow" aria-hidden="true">→</div>
-        <div class="flow__node"><h3>我的应用对阵表</h3><p>比分·胜负实时显示</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 운영 사례 — 제46회 도봉구청장기 배드민턴대회 (2026.10.24~25, 2026-10-27 추가) -->
-  <section class="section section--raise" id="dobong">
-    <div class="container">
-      <div class="sec-head reveal">
-        <p class="eyebrow">Case · 2026.10.24–25</p>
-        <h2>从海报制作到赛事运营，<br>第46届道峰区区长杯羽毛球赛</h2>
-        <p>2026年10月24日（周六）至25日（周日）两天，在多乐院室内羽毛球馆举行的这项赛事，由Supports提供运营支持。从海报、参赛报名到对阵编排、场地平板计分、应用实时对阵表，一条流程贯穿到底。<strong>663支队伍参赛，987场比赛全部完成。</strong></p>
-      </div>
-      <div class="event-stats reveal">
-        <div class="event-stat"><b>663</b><span>参赛队伍</span></div>
-        <div class="event-stat"><b>987</b><span>比赛 · 全部完成</span></div>
-        <div class="event-stat"><b>13</b><span>场地 · 两天</span></div>
-        <div class="event-stat"><b>82</b><span>项目（按年龄·级别划分）</span></div>
-        <div class="event-stat event-stat--wide"><b>965</b><span>比赛在场地平板上录入比分</span></div>
-      </div>
-      <ol class="ops-steps reveal" aria-label="Supports负责的运营环节">
-        <li><h3>海报制作</h3><p>制作了宣传赛事的海报。</p></li>
-        <li><h3>参赛报名</h3><p>准备了按俱乐部报名的表格。</p></li>
-        <li><h3>对阵·场地分配</h3><p>排好了82个项目的对阵以及比赛时间·场地。</p></li>
-        <li><h3>场地平板计分</h3><p>13片场地上，裁判即时录入比分。</p></li>
-        <li><h3>应用实时对阵表</h3><p>比分同步显示在主席台画面和Supports应用上。</p></li>
-      </ol>
-      <div class="event-hero reveal">
-        <img src="../assets/tournament/dobong46_court.jpg" width="1080" height="880" alt="第46届道峰区区长杯羽毛球赛横幅与多乐院室内羽毛球馆的场地（人脸已模糊处理）" loading="lazy" style="object-position: center 38%;">
-        <div class="event-hero__overlay">
-          <span class="event-hero__badge"><b>●</b> 第46届道峰区区长杯羽毛球赛</span>
-          <h3>2026年10月24日–25日 · 多乐院室内羽毛球馆</h3>
-          <p>13片场地，两天，987场比赛。场地上录入的比分即时同步到应用对阵表。</p>
-        </div>
-      </div>
-      <div class="photo-mosaic reveal">
-        <figure class="wide"><img src="../assets/tournament/dobong46_opening.jpg" width="1080" height="620" alt="开幕式——在赛事横幅下的体育馆地板上集合的参赛者（所有人均已模糊处理）" loading="lazy"><figcaption>开幕式</figcaption></figure>
-        <figure class="contain"><img src="../assets/tournament/dobong46_poster.jpg" width="1080" height="1350" alt="Supports制作的第46届道峰区区长杯羽毛球赛海报——10月24日至25日，多乐院室内羽毛球馆（海报人物为AI生成图片，联系人信息已遮挡）" loading="lazy"><figcaption>Supports制作的赛事海报</figcaption></figure>
-        <figure><img src="../assets/tournament/dobong46_match.jpg" width="1080" height="600" alt="在场外观看比赛的参赛者背影和正在比赛的场地（人脸已模糊处理）" loading="lazy"><figcaption>13片场地同时开赛</figcaption></figure>
-        <figure class="wide"><img src="../assets/tournament/dobong46_award.jpg" width="1080" height="596" alt="颁奖仪式——赛事横幅下的获奖队伍（人脸已模糊处理，奖金字样已遮挡）" loading="lazy"><figcaption>82个项目颁奖</figcaption></figure>
-      </div>
-      <p class="photo-note" style="color:var(--text-2)">主办 道峰区体育会 · 承办 道峰区羽毛球协会 · Supports提供赛事运营支持 · 照片中的人脸已模糊处理，奖金字样和联系人信息已遮挡 · 如需停止展示照片，请联系：<a href="mailto:tjvhcm@gmail.com" style="text-decoration:underline">tjvhcm@gmail.com</a></p>
-      <div class="case-cta reveal">
-        <div>
-          <h3>感谢各位的参与。下一场赛事，也和Supports一起筹备吧</h3>
-          <p>海报·参赛报名·对阵编排·场地平板计分·应用实时对阵表。可以只挑选需要的环节进行咨询。</p>
-        </div>
-        <div class="case__actions">
-          <a class="btn btn--violet" href="mailto:tjvhcm@gmail.com?subject=%E3%80%90%E8%B5%9B%E4%BA%8B%E8%BF%90%E8%90%A5%E5%92%A8%E8%AF%A2%E3%80%91Supports%E5%AE%98%E7%BD%91&amp;body=%E8%B5%9B%E4%BA%8B%E5%90%8D%E7%A7%B0%C2%B7%E9%A1%B9%E7%9B%AE%EF%BC%9A%0A%E9%A2%84%E5%AE%9A%E6%97%A5%E6%9C%9F%C2%B7%E5%9C%B0%E7%82%B9%EF%BC%9A%0A%E9%A2%84%E8%AE%A1%E5%8F%82%E8%B5%9B%E9%98%9F%E6%95%B0%EF%BC%9A%0A%E6%89%80%E9%9C%80%E6%9C%8D%E5%8A%A1%EF%BC%88%E6%B5%B7%E6%8A%A5%C2%B7%E6%8A%A5%E5%90%8D%C2%B7%E5%AF%B9%E9%98%B5%C2%B7%E8%AE%B0%E5%88%86%E6%9D%BF%C2%B7%E5%BA%94%E7%94%A8%20LIVE%EF%BC%89%EF%BC%9A%0A%E8%81%94%E7%B3%BB%E4%BA%BA%E8%81%94%E7%B3%BB%E6%96%B9%E5%BC%8F%EF%BC%9A%0A">赛事运营咨询</a>
-          <a class="btn btn--ghost" href="#download-cta">安装应用</a>
-        </div>
-      </div>
-      <p class="op-linkrow">如果您是想委托赛事的主办方 → <a class="op-inline-link" href="operators.html">羽毛球赛事运营代办介绍</a></p>
-    </div>
-  </section>
-
-  <!-- 코트 태블릿 점수 입력 (2026-12-01 추가) -->
-  <section class="section" id="scoreboard">
-    <div class="container">
-      <div class="op-split">
-        <div class="op-qa reveal">
-          <p class="eyebrow">Scoreboard</p>
-          <h2>场地平板记分板能做什么？</h2>
-          <p>Supports记分板是一款供裁判在场边平板上录入比分的应用。录入的比分会即时同步到运营台的对阵表和选手应用里的对阵表。在第46届道峰区区长杯羽毛球赛中，987场比赛里有965场是在场地平板上录入的。</p>
-        </div>
-        <figure class="op-shot reveal"><img src="../assets/tournament/bus_desk2.jpg" width="1000" height="750" alt="赛事本部桌上按场地摆放的平板记分板和运营用笔记本电脑（画面内容已遮挡）" loading="lazy" data-shot="scoreboard"><figcaption>首尔公交羽毛球赛 · 各场地的平板记分板</figcaption></figure>
-      </div>
-      <div class="op-cards op-gap-top reveal">
-        <article class="op-card">
-          <div class="op-card__body">
-            <span class="op-card__num">01</span>
-            <h3>录入比分</h3>
-            <p>在场地平板上录入比赛比分，录入的比分马上就能在应用里看到。</p>
-          </div>
-        </article>
-        <article class="op-card">
-          <div class="op-card__body">
-            <span class="op-card__num">02</span>
-            <h3>运营台通知</h3>
-            <p>在平板上点击“选手未到场”“申请用球”“呼叫”，通知就会发送到运营台。发送后，屏幕中央会弹出“已通知运营台”的确认窗口。</p>
-          </div>
-        </article>
-        <article class="op-card">
-          <div class="op-card__body">
-            <span class="op-card__num">03</span>
-            <h3>判负·弃权处理</h3>
-            <p>在平板上处理判负和弃权，处理结果会同步到运营台画面。</p>
-          </div>
-        </article>
-      </div>
-      <ul class="op-notes">
-        <li>通知发送期间，申请用球·呼叫·弃权按钮会被锁定。</li>
-        <li>未到场和申请用球通知会接着转为AI场内广播。<a href="features/announce.html">AI场内广播 →</a></li>
-      </ul>
-      <div class="op-linkrow">
-        <span>您要举办赛事吗？</span>
-        <a class="btn btn--violet" href="operators.html">了解赛事运营</a>
-        <a class="btn btn--ghost" href="mailto:tjvhcm@gmail.com?subject=%E3%80%90%E5%92%A8%E8%AF%A2%E6%8A%A5%E4%BB%B7%E3%80%91Supports%E8%B5%9B%E4%BA%8B%E8%BF%90%E8%90%A5&amp;body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2Supports%E8%B5%9B%E4%BA%8B%E8%BF%90%E8%90%A5%E7%9A%84%E6%8A%A5%E4%BB%B7%E3%80%82%0A%0A1.%20%E8%B5%9B%E4%BA%8B%E5%90%8D%E7%A7%B0%EF%BC%9A%0A2.%20%E9%A1%B9%E7%9B%AE%EF%BC%9A%0A3.%20%E9%A2%84%E5%AE%9A%E6%97%A5%E6%9C%9F%C2%B7%E5%9C%B0%E7%82%B9%EF%BC%9A%0A4.%20%E9%A2%84%E8%AE%A1%E5%8F%82%E8%B5%9B%E9%98%9F%E6%95%B0%EF%BC%9A%0A5.%20%E6%89%80%E9%9C%80%E6%9C%8D%E5%8A%A1%EF%BC%88%E8%AF%B7%E4%BF%9D%E7%95%99%E9%80%82%E7%94%A8%E9%A1%B9%EF%BC%89%EF%BC%9A%0A%20-%20%E6%B5%B7%E6%8A%A5%0A%20-%20%E5%8F%82%E8%B5%9B%E6%8A%A5%E5%90%8D%0A%20-%20%E5%AF%B9%E9%98%B5%E8%A1%A8%0A%20-%20%E5%9C%BA%E5%9C%B0%E5%B9%B3%E6%9D%BF%E8%AE%B0%E5%88%86%E6%9D%BF%0A%20-%20AI%E5%9C%BA%E5%86%85%E5%B9%BF%E6%92%AD%0A%20-%20%E5%BA%94%E7%94%A8%20LIVE%0A6.%20%E8%81%94%E7%B3%BB%E4%BA%BA%E5%A7%93%E5%90%8D%C2%B7%E8%81%94%E7%B3%BB%E6%96%B9%E5%BC%8F%EF%BC%9A%0A7.%20%E5%85%B6%E4%BB%96%EF%BC%9A%0A" data-quote-open>咨询报价</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 외부 대회 운영 실적 — 서울 버스 배드민턴 대회 (2026.10.09) -->
-  <section class="section" id="event-bus">
-    <div class="container">
-      <div class="sec-head reveal">
-        <p class="eyebrow">Tournament Operations</p>
-        <h2>其他团体的赛事，<br>Supports也能运营</h2>
-        <p>2026年10月9日，首尔公交羽毛球赛的对阵编排和比赛运营由Supports负责。根据参赛名单自动分配对阵·比赛时间·场地，10片场地的平板记分板上录入的比分即时同步到应用对阵表。<strong>126场比赛当天全部完成。</strong></p>
-      </div>
-      <div class="event-stats reveal">
-        <div class="event-stat"><b>80</b><span>参赛队伍</span></div>
-        <div class="event-stat"><b>126</b><span>比赛场次</span></div>
-        <div class="event-stat"><b>10</b><span>场地</span></div>
-        <div class="event-stat"><b>10台</b><span>平板记分板</span></div>
-      </div>
-      <div class="photo-mosaic reveal">
-        <figure class="wide"><img src="../assets/tournament/bus_desk1.jpg" width="1200" height="615" alt="首尔公交羽毛球赛的赛事本部运营台——显示器和笔记本电脑上的Supports对阵管理界面（画面内容已遮挡）" loading="lazy"><figcaption>赛事本部 · 对阵管理</figcaption></figure>
-        <figure><img src="../assets/tournament/bus_desk2.jpg" width="1000" height="750" alt="赛事本部桌上按场地摆放的平板记分板和运营用笔记本电脑（画面内容已遮挡）" loading="lazy"><figcaption>各场地的平板记分板</figcaption></figure>
-        <figure><img src="../assets/tournament/bus_award1.jpg" width="1000" height="750" alt="首尔公交羽毛球赛冠军颁奖——在Supports背景墙前手持冠军牌和奖品的两名参赛者（人脸已打码）" loading="lazy"><figcaption>🏆 首尔公交赛 · 冠军</figcaption></figure>
-        <figure><img src="../assets/tournament/bus_award2.jpg" width="1000" height="750" alt="首尔公交羽毛球赛冠军颁奖——Supports背景墙前的冠军队伍（人脸已打码）" loading="lazy"><figcaption>🏆 首尔公交赛 · 冠军</figcaption></figure>
-        <figure><img src="../assets/tournament/bus_award3.jpg" width="1000" height="750" alt="首尔公交羽毛球赛冠军颁奖——手持冠军牌和奖品的参赛者们（人脸已打码）" loading="lazy"><figcaption>🏆 首尔公交赛 · 冠军</figcaption></figure>
-      </div>
-      <p class="photo-note" style="color:var(--text-2)">首尔公交羽毛球赛（2026年10月9日）现场 · 为保护个人信息，参赛者的面部、姓名·所属单位以及运营画面均已遮挡 · 如需停止展示照片，请联系：<a href="mailto:tjvhcm@gmail.com" style="text-decoration:underline">tjvhcm@gmail.com</a></p>
     </div>
   </section>
 
@@ -487,40 +580,15 @@
     </div>
   </section>
 
-  <section class="section section--raise" id="event">
-    <div class="container">
-      <div class="sec-head reveal">
-        <p class="eyebrow">Real Tournament</p>
-        <h2>我们不只是画对阵表，<br>我们亲自办比赛</h2>
-        <p>我们实际举办了第2届Supports杯全国羽毛球赛（2026年9月5日，抱川加山体育中心）。从租借体育馆、按级别分组的小组赛、实时记分板，到冠亚军颁奖——全程由Supports运营。</p>
-      </div>
-      <div class="event-hero reveal">
-        <img src="../assets/tournament/court2.jpg" alt="第2届Supports杯羽毛球赛比赛现场——多片场地同时运行" loading="lazy">
-        <div class="event-hero__overlay">
-          <span class="event-hero__badge"><b>●</b> 第2届Supports杯全国羽毛球赛</span>
-          <h3>用实时记分板运营的真正赛事</h3>
-          <p>应用中生成的对阵与现场平板记分板实时联动。</p>
-        </div>
-      </div>
-      <div class="award-grid reveal">
-        <figure><img src="../assets/tournament/award5.jpg" alt="Supports杯冠军颁奖" loading="lazy"><figcaption>🏆 冠军</figcaption></figure>
-        <figure><img src="../assets/tournament/award6.jpg" alt="Supports杯亚军颁奖" loading="lazy"><figcaption>🥈 亚军</figcaption></figure>
-        <figure><img src="../assets/tournament/award2.jpg" alt="Supports杯亚军颁奖" loading="lazy"><figcaption>🥈 亚军</figcaption></figure>
-        <figure><img src="../assets/tournament/award4.jpg" alt="Supports杯参与奖——全败·小组出局奖" loading="lazy"><figcaption>😎 全败·小组出局奖</figcaption></figure>
-      </div>
-      <p class="photo-note">第2届Supports杯真实赛事现场 · 参赛者面部已做隐私处理</p>
-    </div>
-  </section>
-
   <!-- 유튜브 대회 영상 -->
   <section class="section" id="videos">
     <div class="container">
       <div class="sec-head reveal">
         <p class="eyebrow">Match Highlights</p>
         <h2>关键回合，再看一遍</h2>
-        <p>扣杀落地的瞬间、平分时的紧张、领奖台上的欢呼——Supports赛事的每个画面，都在视频里。</p>
+        <p>Supports上传到YouTube的赛事比赛视频。</p>
       </div>
-      <div class="video-grid video-grid--all reveal" data-videos="20">
+      <div class="video-grid video-grid--all reveal" data-videos="6">
         <div class="video-empty">正在加载赛事视频…</div>
       </div>
       <div class="video-more reveal">

@@ -2799,3 +2799,130 @@ html:lang(ja) .hero h1 .grad-text {
     grid-template-columns: 1fr;
   }
 }
+
+/* ═══ 대회 쪽 재구성 (2026-12-22) — 추가만, 기존 규칙 무변경 ═══ */
+/* 머리 구역의 기능 칩(누르면 해당 기능 카드로) */
+a.chip {
+  text-decoration: none;
+  color: inherit;
+}
+
+a.chip:hover {
+  border-color: var(--violet-line);
+  color: var(--violet-deep);
+}
+
+/* 기능 카드 5장 */
+.feat-cards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+.feat-cards .op-card {
+  scroll-margin-top: 96px;
+}
+
+.feat-cards .op-card__body {
+  padding: 20px 18px 18px;
+}
+
+/* 운영한 대회 카드 4장 */
+.ref-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.ref-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-card);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(23, 24, 29, 0.05);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.2s var(--ease), box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.ref-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--violet-line);
+  box-shadow: var(--shadow-card);
+}
+
+.ref-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background: var(--bg-dark);
+}
+
+.ref-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px 18px 20px;
+}
+
+.ref-card__num {
+  font-size: 0.78rem;
+  font-weight: 900;
+  color: var(--violet);
+  letter-spacing: 0.1em;
+}
+
+.ref-card__num em {
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--violet);
+  color: #fff;
+  font-style: normal;
+  letter-spacing: 0;
+}
+
+.ref-card h3 {
+  font-size: 1.05rem;
+  line-height: 1.4;
+  word-break: keep-all;
+}
+
+.ref-card p {
+  color: var(--text-2);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  word-break: keep-all;
+}
+
+.ref-card p.ref-card__stat {
+  color: var(--text);
+  font-weight: 700;
+}
+
+/* 대회별 구역: 위쪽 굵은 경계로 대회가 바뀌는 곳을 보이게 */
+.ref-sec {
+  border-top: 3px solid var(--violet-line);
+  scroll-margin-top: 72px;
+}
+
+@media (max-width: 1100px) {
+  .feat-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .ref-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .feat-cards,
+  .ref-cards {
+    grid-template-columns: 1fr;
+  }
+}
