@@ -8,7 +8,7 @@
 
 ## 주요 페이지
 - [홈](https://supportsmt.com/): 써포츠 소개, 대회 결과 공지, 최근 운영 대회, 앱 받는 곳
-- [대회](https://supportsmt.com/tournaments.html): 기능 5개(대진표·코트 태블릿 스코어보드·LIVE 실시간 점수·입상결과·입상 인증서)와 운영한 대회 4개(제2회 써포츠배 2026.09.05 #event · 서울 버스 배드민턴 대회 2026.10.09 #event-bus · 제46회 도봉구청장기 2026.10.24~25 #dobong · 제2회 도봉구 여성·청년회 2026.12.19~20 #dobong-women-youth)
+- [대회](https://supportsmt.com/tournaments.html): 기능 5개(대진표·코트 태블릿 스코어보드·LIVE 실시간 점수·입상결과·입상 인증서)와 운영한 대회 4개(최신순: 제2회 도봉구 여성·청년회 2026.12.19~20 #dobong-women-youth · 제46회 도봉구청장기 2026.10.24~25 #dobong · 서울 버스 배드민턴 대회 2026.10.09 #event-bus · 제2회 써포츠배 2026.09.05 #event)
 - [모임](https://supportsmt.com/groups.html): 운동 모임 회원관리·랜덤 대진표·참석 관리·회비 관리
 - [뽐](https://supportsmt.com/bbom.html): 운동 영상 자랑하기, 유튜브 바로 업로드
 - [구장](https://supportsmt.com/courts.html): 지도에서 찾는 700개+ 구장 정보
