@@ -2926,3 +2926,8 @@ a.chip:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* 히어로 운영 문의 (2026-12-24) */
+.hero__ops { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 14px; }
+.hero__ops .btn { min-height: 44px; display: inline-flex; align-items: center; }
+.hero__ops-note { margin: 0; font-size: 14px; opacity: .85; }
