@@ -2931,3 +2931,5 @@ a.chip:hover {
 .hero__ops { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 14px; }
 .hero__ops .btn { min-height: 44px; display: inline-flex; align-items: center; }
 .hero__ops-note { margin: 0; font-size: 14px; opacity: .85; }
+/* 무상 지원 문장은 한 덩어리로 줄을 바꾼다 (2026-12-26) */
+.hero__ops-keep { display: inline-block; text-wrap: balance; }
